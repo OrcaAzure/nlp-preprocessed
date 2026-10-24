@@ -59,7 +59,7 @@ def convert(row):
     return out
 
 
-def main(inp="ilokano_dictionary_food.csv", out="ilokano_dictionary_food.json"):
+def main(inp="ilokano_dictionary_food_v2.csv", out="ilokano_dictionary_food.json"):
     with open(inp, newline="", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
         if "headword" not in (reader.fieldnames or []):
