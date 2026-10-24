@@ -25,7 +25,6 @@ Ilokano-dictionary.pdf
         ▼
 ilokano_dictionary_full.csv     all entries, with food flag
 ilokano_dictionary_food.csv     culinary candidates only (565 entries)
-food.json                       the same 565 entries as JSON
         │   manual verification of the food CSV
         ▼
     csv_to_json.py
@@ -71,7 +70,6 @@ Each script also accepts paths:
 | `rows.json` | Intermediate output of `parse.py` |
 | `ilokano_dictionary_full.csv` | All parsed entries; `is_food_related` is `yes` or `no` |
 | `ilokano_dictionary_food.csv` | Culinary candidates, in dictionary (alphabetical) order. **This is the file to verify by hand** |
-| `food.json` | Raw JSON copy of the food entries (flat strings, not website-ready) |
 | `ilokano_dictionary_food.json` | Final JSON for the website |
 
 ## CSV columns
@@ -146,6 +144,7 @@ What the conversion does:
 - headwords, cross-references and affixes are lowercased, and so are ALL-CAPS words inside definitions
 - `definition` is renamed `definitions`, and `is_food_related` is dropped because it is always `yes`
 - `raw_entry` is left untouched
+- only the columns present in the CSV are written, so you can delete columns you don't need (only `headword` is required)
 
 ## Known issues and limitations
 

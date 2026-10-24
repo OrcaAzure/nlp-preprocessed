@@ -36,7 +36,7 @@ for r in rows:
     m=re.match(r'^\[pl\.\s*([^\]]+)\]\s*,?\s*(.*)$',raw)
     plural=''
     if m:
-        plural=m.group(1).strip();
+        plural=m.group(1).strip(); 
         r['definition']=re.sub(r'^\[pl\.\s*[^\]]+\]\s*,?\s*','',raw)
         r['examples']=''
     pl2=re.findall(r'\[pl\.\s*([^\]]+)\]',raw)
@@ -49,7 +49,7 @@ for r in rows:
     neg=bool(re.search(NEG,g))
     strong=[h for h in hits if h in STRONG]
     # require: at least one strong hit, not a pure negative-context hit
-    isfood = bool(strong) and etype in ('main','variant_form')
+    isfood = bool(strong) and etype in ('main','variant_form') 
     if isfood and neg and len(strong)<=2: isfood=False
     cats=strong if isfood else []
     conf=''
@@ -71,4 +71,3 @@ def w(path,rows_,header_note):
 w(OUT+'/ilokano_dictionary_full.csv',out,'')
 w(OUT+'/ilokano_dictionary_food.csv',food,'')
 print(len(out),len(food)); print(collections.Counter(c for r in food for c in r['food_category'].split('; ')))
-with open(W+'/food.json','w',encoding='utf-8') as f: json.dump(food,f,ensure_ascii=False)
