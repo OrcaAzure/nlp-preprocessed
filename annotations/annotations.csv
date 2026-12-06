@@ -1,0 +1,234 @@
+﻿row_id,entry_id,sense,headword,pos,affix,definition_start,annotator,is_culinary,category,unsure,note,timestamp
+ilo-00001-1,ilo-00001,1,A,adv.,,"indeed, of course; then: a confirmatory particle t",,no,,0,,2026-12-06T13:52:34
+ilo-00002-1,ilo-00002,1,A,,,var. of NGA.,,no,,0,,2026-12-06T13:52:35
+ilo-00003-1,ilo-00003,1,AAK,n.,,"dirt, anything dirty - usually in child’s talk.",,no,,0,,2026-12-06T13:52:37
+ilo-00004-1,ilo-00004,1,AANAKAN,,,see under ANAK.,,no,,0,,2026-12-06T13:52:43
+ilo-00005-1,ilo-00005,1,AANGSAN,,,see under ANGES.,,no,,0,,2026-12-06T13:52:44
+ilo-00006-1,ilo-00006,1,ABA,n.,,taro.,,yes,Food Ingredients,0,,2026-12-06T13:54:02
+ilo-00007-1,ilo-00007,1,AB-AB,v.,/MANG-:-AN/,to drink from a fountain or faucet with the lips t,,yes,Eating and Drinking,0,,2026-12-06T13:54:31
+ilo-00008-1,ilo-00008,1,SANGKAAB-AB,n.,,one draught or draft.,,no,,0,,2026-12-06T13:54:36
+ilo-00009-1,ilo-00009,1,ABABA,adj.,/(NA-)/,short in extent or duration.,,no,,0,,2026-12-06T13:54:37
+ilo-00009-2,ilo-00009,2,ABABA,v.,/-UM-/,,,no,,0,,2026-12-06T13:54:42
+ilo-00010-1,ilo-00010,1,ABABAW,adj.,/(NA-)/,"shallow, not deep; superficial, not profound.",,no,,0,,2026-12-06T13:54:44
+ilo-00010-2,ilo-00010,2,ABABAW,v.,/-UM-/,,,no,,0,,2026-12-06T13:54:48
+ilo-00011-1,ilo-00011,1,ABAGA,n.,,shoulder.,,no,,0,,2026-12-06T13:54:49
+ilo-00011-2,ilo-00011,2,ABAGA,v.,/MANGI: I-/,to place (something) on the shoulder.,,no,,0,,2026-12-06T13:54:50
+ilo-00012-1,ilo-00012,1,ABAGAT,n.,,south wind.,,no,,0,,2026-12-06T13:54:54
+ilo-00013-1,ilo-00013,1,ABAGATAN,n.,,"south, the southern region.",,no,,0,,2026-12-06T13:54:57
+ilo-00014-1,ilo-00014,1,ABAK,v.,"/AG-, MANG-/","to win (in gambling, a contest, etc.).",,no,,0,,2026-12-06T13:54:58
+ilo-00014-2,ilo-00014,2,ABAK,v.,/MANG-: PANG--AN/,"to win (in gambling, a contest, etc.).",,no,,0,,2026-12-06T13:55:00
+ilo-00014-3,ilo-00014,3,ABAK,v.,/-UM-:-EN/,"to defeat or win over (someone) (in gambling, a co",,no,,0,,2026-12-06T13:55:03
+ilo-00015-1,ilo-00015,1,ABAK,v.,/MA-/,"1. to lose money (in gambling, a contest, etc.). 2",,no,,0,,2026-12-06T13:55:04
+ilo-00015-2,ilo-00015,2,ABAK,v.,/MA-/,"to lose (money) (in gambling, a contest, etc.).",,no,,0,,2026-12-06T13:55:05
+ilo-00016-1,ilo-00016,1,ABAKA,n.,,Manila hemp.,,no,,0,,2026-12-06T13:55:06
+ilo-00017-1,ilo-00017,1,ABAL-ABAL,n.,,"a kind of brown, burrowing June beetle or June bug",,yes,Food Ingredients,0,,2026-12-06T13:55:23
+ilo-00018-1,ilo-00018,1,ABALAYAN,n.,,1. the relationship between the parents of a marri,,no,,0,,2026-12-06T13:55:28
+ilo-00019-1,ilo-00019,1,AGABALAYAN,,,the term used to designate two parents whose child,,no,,0,,2026-12-06T13:55:29
+ilo-00020-1,ilo-00020,1,ABALBALAY,n.,,"toy, plaything.",,no,,0,,2026-12-06T13:55:31
+ilo-00020-2,ilo-00020,2,ABALBALAY,v.,"/AG-, MANG-:-EN/",1. to play with as with a toy; to trifle with. 2. ,,no,,0,,2026-12-06T13:55:32
+ilo-00021-1,ilo-00021,1,ABALEN,n.,,a kind of white larva that lives in the earth and ,,yes,Food Ingredients,0,,2026-12-06T13:55:57
+ilo-00022-1,ilo-00022,1,ABANIKO,n.,,fan.,,no,,0,,2026-12-06T13:56:04
+ilo-00023-1,ilo-00023,1,ABANG,n.,,rent.,,no,,0,,2026-12-06T13:56:05
+ilo-00023-2,ilo-00023,2,ABANG,v.,"/-UM-, MANG-:-AN/",to rent.,,no,,0,,2026-12-06T13:56:06
+ilo-00024-1,ilo-00024,1,ABANG,v.,/AG-:-AN/,"to wait for (a person, a bus, etc.) in the way.",,no,,0,,2026-12-06T13:56:07
+ilo-00025-1,ilo-00025,1,ABANG,v.,/-UM-:-AN/,"to ambush, waylay; to lie in wait for and attack.",,no,,0,,2026-12-06T13:56:09
+ilo-00026-1,ilo-00026,1,ABAY,n.,,side (of).,,no,,0,,2026-12-06T13:56:10
+ilo-00026-2,ilo-00026,2,ABAY,v.,/-UM-:-EN/,to stay or stand by the side of.,,no,,0,,2026-12-06T13:56:12
+ilo-00026-3,ilo-00026,3,ABAY,v.,/MAKI-: KA-/,to stay or stand by the side of.,,no,,0,,2026-12-06T13:56:13
+ilo-00026-4,ilo-00026,4,ABAY,v.,/AG-/,[with pl. subject] to stand side by side.,,no,,0,,2026-12-06T13:56:14
+ilo-00026-5,ilo-00026,5,ABAY,v.,/MANGI-: I-/,"to put or place by, or take (someone or something)",,no,,0,,2026-12-06T13:56:14
+ilo-00027-1,ilo-00027,1,ABAY,n.,,best man in a wedding.,,no,,0,,2026-12-06T13:56:17
+ilo-00028-1,ilo-00028,1,ABBAT,v.,/MANG-:-AN/,to let the water or liquid (of what one is cooking,,yes,Food Preparation and Cooking,0,,2026-12-06T13:56:41
+ilo-00029-1,ilo-00029,1,ABBONG,n.,,"cover, lid.",,yes,Kitchen Tools and Equipment,0,,2026-12-06T13:57:05
+ilo-00029-2,ilo-00029,2,ABBONG,v.,"/AG-, MANG-:-AN/","to cover (face, pot, hole, etc.).",,yes,Food Preparation and Cooking,0,,2026-12-06T13:57:12
+ilo-00029-3,ilo-00029,3,ABBONG,v.,/MANGI-: I-/,"to cover with, use to cover.",,yes,Food Preparation and Cooking,0,,2026-12-06T13:57:36
+ilo-00029-4,ilo-00029,4,ABBONG,v.,/MA--AN/,"to be covered with, be screened off by.",,yes,Food Preparation and Cooking,0,,2026-12-06T13:57:38
+ilo-00030-1,ilo-00030,1,ABEL,n.,,"textile, specifically cloth woven in the native lo",,no,,0,,2026-12-06T13:57:44
+ilo-00030-2,ilo-00030,2,ABEL,v.,/AG-/,"to weave cloth, especially in the native loom.",,no,,0,,2026-12-06T13:57:44
+ilo-00030-3,ilo-00030,3,ABEL,v.,/MANG-:-EN/,"[=ABLEN] to weave (a blanket, a curtain, etc.), es",,no,,0,,2026-12-06T13:57:45
+ilo-00031-1,ilo-00031,1,PAGABLAN,n.,,native loom.,,no,,0,,2026-12-06T13:57:48
+ilo-00032-1,ilo-00032,1,ABENTURERO,n.,,"adventurer, explorer.",,no,,0,,2026-12-06T13:57:49
+ilo-00033-1,ilo-00033,1,ABER,n.,,a kind of fish about the size and shape of a sardi,,yes,Food Ingredients,0,,2026-12-06T13:57:53
+ilo-00034-1,ilo-00034,1,ABI,v.,/MANG-:-EN/,"to mock, insult, affront, villify; to belittle.",,no,,0,,2026-12-06T13:57:55
+ilo-00035-1,ilo-00035,1,ABIDAY,v.,/AG-/,"to throw a wrap over one’s shoulder, to wrap onese",,no,,0,,2026-12-06T13:57:58
+ilo-00035-2,ilo-00035,2,ABIDAY,v.,/MANG-:-AN/,"to cover or wrap with a drape, a curtain, etc.",,no,,0,,2026-12-06T13:57:59
+ilo-00035-3,ilo-00035,3,ABIDAY,v.,/MANGI-: I-/,to wrap oneself (or someone) around the shoulder w,,no,,0,,2026-12-06T13:58:00
+ilo-00035-4,ilo-00035,4,ABIDAY,v.,/MA--AN/,"to be wrapped or covered with a drape, a curtain, ",,no,,0,,2026-12-06T13:58:01
+ilo-00036-1,ilo-00036,1,ABIG,v.,/MAKI-/,to have adulterous relations with someone; to comm,,no,,0,,2026-12-06T13:58:03
+ilo-00036-2,ilo-00036,2,ABIG,v.,/MAKI-: KA-/,"to have adulterous relations with, to commit adult",,no,,0,,2026-12-06T13:58:04
+ilo-00037-1,ilo-00037,1,ABILIDAD,,,"n, ability, competence, skill, power.",,no,,0,,2026-12-06T13:58:05
+ilo-00038-1,ilo-00038,1,ABIRAT,n.,,1. the relationship between two persons whose spou,,no,,0,,2026-12-06T13:58:07
+ilo-00039-1,ilo-00039,1,ABLAT,v.,/MANG-:-AN/,to whip in a slashing manner.,,no,,0,,2026-12-06T13:58:14
+ilo-00039-2,ilo-00039,2,ABLAT,v.,/MANGI-: I-/,to whip with in a slashing manner.,,no,,0,,2026-12-06T13:58:15
+ilo-00040-1,ilo-00040,1,ABLEN,,,= ABEL + -EN.,,no,,0,,2026-12-06T13:58:17
+ilo-00041-1,ilo-00041,1,ABOGADO,n.,,lawyer.,,no,,0,,2026-12-06T13:58:18
+ilo-00042-1,ilo-00042,1,ABOGASIA,n.,,"law course, law degree.",,no,,0,,2026-12-06T13:58:19
+ilo-00043-1,ilo-00043,1,ABOKADO,n.,,avocado.,,yes,Food Ingredients,0,,2026-12-06T13:58:22
+ilo-00044-1,ilo-00044,1,ABOOS,,,var. of BOOS.,,no,,0,,2026-12-06T13:58:24
+ilo-00045-1,ilo-00045,1,ABRAW,v.,/AG-/,to cook a vegetable dish (INABRAW).,,yes,Food Preparation and Cooking,0,,2026-12-06T13:58:40
+ilo-00045-2,ilo-00045,2,ABRAW,v.,/MANG-:-EN/,to cook (vegetables) into a vegetable dish.,,yes,Food Preparation and Cooking,0,,2026-12-06T13:58:50
+ilo-00046-1,ilo-00046,1,INABRAW,n.,,vegetable dish.,,yes,Prepared Foods and Drinks,0,,2026-12-06T13:58:56
+ilo-00047-1,ilo-00047,1,ABRIL,n.,,April.,,no,,0,,2026-12-06T13:59:03
+ilo-00048-1,ilo-00048,1,ABRILATA or ABRILLATA,n.,,can-opener.,,yes,Kitchen Tools and Equipment,0,,2026-12-06T13:59:07
+ilo-00049-1,ilo-00049,1,ABRISIETE,v.,/MANG-:-EN/,to hold (someone) around the waist.,,no,,0,,2026-12-06T13:59:09
+ilo-00049-2,ilo-00049,2,ABRISIETE,v.,/AG-/,[with pl. subject] to hold (each other) around the,,no,,0,,2026-12-06T13:59:11
+ilo-00050-1,ilo-00050,1,ABROT,v.,/MANG-:-EN/,"to recover, redeem, win back.",,no,,0,,2026-12-06T13:59:11
+ilo-00051-1,ilo-00051,1,ABUG,v.,/MANG-:-EN/,"to drive off, drive away.",,no,,0,,2026-12-06T13:59:15
+ilo-00051-2,ilo-00051,2,ABUG,v.,/MANGI-: I-/,"to drive away toward (a place, a person, etc.).",,no,,0,,2026-12-06T13:59:16
+ilo-00052-1,ilo-00052,1,ABULOG,n.,,fence enclosing the space under a house built on s,,no,,0,,2026-12-06T13:59:20
+ilo-00052-2,ilo-00052,2,ABULOG,v.,/MANG-:-AN/,to fence the space under (a house).,,no,,0,,2026-12-06T13:59:21
+ilo-00053-1,ilo-00053,1,ABULOY,v.,/MANG-:-AN/,"to acquiesce to, consent to, agree with, approve.",,no,,0,,2026-12-06T13:59:27
+ilo-00054-1,ilo-00054,1,ABUNG,n.,,hut; a temporary shelter.,,no,,0,,2026-12-06T13:59:29
+ilo-00055-1,ilo-00055,1,ABUNG-ABUNG,n.,,a small hut; a small hut-like structure used in re,,no,,0,,2026-12-06T13:59:30
+ilo-00056-1,ilo-00056,1,ABUNGOT,v.,/AG-/,"to cover one’s head or eyes (with a handkerchief, ",,no,,0,,2026-12-06T13:59:34
+ilo-00056-2,ilo-00056,2,ABUNGOT,v.,/MANG-:-AN/,to cover (one’s eyes or of someone); to blindfold ,,no,,0,,2026-12-06T13:59:35
+ilo-00056-3,ilo-00056,3,ABUNGOT,v.,/MANGI-: I-/,to use to cover the head with.,,no,,0,,2026-12-06T13:59:35
+ilo-00057-1,ilo-00057,1,ABUROY,n.,,"a female who gave birth to twins, triplets, etc. o",,no,,0,,2026-12-06T13:59:38
+ilo-00058-1,ilo-00058,1,"ABUS; ABUS TA, ABUS MAN PAY TA",conj.,,"while, whereas, although, in spite of the fact tha",,no,,0,,2026-12-06T13:59:41
+ilo-00059-1,ilo-00059,1,ABUSO,v.,/AG-/,"to pester, bother, irritate someone.",,no,,0,,2026-12-06T13:59:42
+ilo-00059-2,ilo-00059,2,ABUSO,v.,/MANG-:-EN/,"to pester, bother, irritate.",,no,,0,,2026-12-06T13:59:43
+ilo-00060-1,ilo-00060,1,ABUT,v.,/-UM-/,"to reach, arrive in.",,no,,0,,2026-12-06T13:59:45
+ilo-00060-2,ilo-00060,2,ABUT,v.,/MAKA-: MA-AN/,to (be able to) overtake or reach.,,no,,0,,2026-12-06T13:59:46
+ilo-00061-1,ilo-00061,1,ABUT,n.,,"hole, opening, leak, puncture, crevice.",,no,,0,,2026-12-06T13:59:49
+ilo-00061-2,ilo-00061,2,ABUT,v.,/MANG-:-AN/,"to put or make a hole on, to puncture.",,no,,0,,2026-12-06T13:59:50
+ilo-00061-3,ilo-00061,3,ABUT,v.,/MANGI-: I-/,to put or drop in a hole or opening; to put or dro,,no,,0,,2026-12-06T14:00:11
+ilo-00061-4,ilo-00061,4,ABUT,v.,/MAI-/,to fall into a hole or opening; to go through a ho,,no,,0,,2026-12-06T14:00:11
+ilo-00062-1,ilo-00062,1,ABUYO,n.,,wild jungle or mountain chicken.,,yes,Food Ingredients,0,,2026-12-06T14:00:18
+ilo-00063-1,ilo-00063,1,AD-ADDA,,,see under ADDA.,,no,,0,,2026-12-06T14:02:27
+ilo-00064-1,ilo-00064,1,ADAL,v.,/AG-/,to study one’s lesson or course.,,no,,0,,2026-12-06T14:02:29
+ilo-00064-2,ilo-00064,2,ADAL,v.,/MANG-: EN/,"to study, examine, investigate.",,no,,0,,2026-12-06T14:02:30
+ilo-00065-1,ilo-00065,1,ADALEM,adj.,/(NA-)/,deep; profound.,,no,,0,,2026-12-06T14:02:31
+ilo-00065-2,ilo-00065,2,ADALEM,v.,/-UM-/,,,no,,0,,2026-12-06T14:02:32
+ilo-00066-1,ilo-00066,1,ADANI,v.,/-UM-/,"to approach, come near.",,no,,0,,2026-12-06T14:02:33
+ilo-00067-1,ilo-00067,1,ADAT,n.,,"bad or unpleasant taste, as the aftertaste of oyst",,yes,Food Characteristics,0,,2026-12-06T14:02:36
+ilo-00067-2,ilo-00067,2,ADAT,adj.,/NA-/,having bad or unpleasant taste.,,yes,Food Characteristics,0,,2026-12-06T14:02:38
+ilo-00068-1,ilo-00068,1,ADAW,v.,"/-UM-, MANG-/",to borrow fire or light.,,no,,0,,2026-12-06T14:03:25
+ilo-00069-1,ilo-00069,1,ADAW,v.,/MANG-:-EN/,to remove (a pot or something that is being cooked,,yes,Food Preparation and Cooking,0,,2026-12-06T14:03:30
+ilo-00070-1,ilo-00070,1,ADAW,v.,/MANG-:-EN/,"to copy, quote, draw or extract from.",,no,,0,,2026-12-06T14:03:32
+ilo-00071-1,ilo-00071,1,ADAYO,adj.,/(NA-)/,"far, distant, remote (in space or probability); fa",,no,,0,,2026-12-06T14:03:34
+ilo-00071-2,ilo-00071,2,ADAYO,adj.,/NA-/,distant; i.e. not close or intimate (toward someon,,no,,0,,2026-12-06T14:03:35
+ilo-00071-3,ilo-00071,3,ADAYO,v.,/-UM-/,to go far from (in space).,,no,,0,,2026-12-06T14:03:36
+ilo-00071-4,ilo-00071,4,ADAYO,v.,/MANGI-: I-/,"to put, transfer or take away from.",,no,,0,,2026-12-06T14:03:37
+ilo-00072-1,ilo-00072,1,ADDAYO,v.,/AG-/,[with pl. subject] to be far or distant from each ,,no,,0,,2026-12-06T14:03:38
+ilo-00073-1,ilo-00073,1,ADDA,,,as -a particle it indicates: 1. the existence or p,,no,,0,,2026-12-06T14:03:41
+ilo-00073-2,ilo-00073,2,ADDA,v.,/MA--AN/,"to have, to be in possession of.",,no,,0,,2026-12-06T14:03:42
+ilo-00074-1,ilo-00074,1,ADDAAN,adj.,,"having, possessing, endowed with.",,no,,0,,2026-12-06T14:03:44
+ilo-00075-1,ilo-00075,1,AD-ADDA,adj.,,more probable or plausible - followed by a sentenc,,no,,0,,2026-12-06T14:03:45
+ilo-00075-2,ilo-00075,2,AD-ADDA,v.,/-UM-/,"to increase, grow further.",,no,,0,,2026-12-06T14:03:46
+ilo-00075-3,ilo-00075,3,AD-ADDA,v.,/MANGI-: I-/,"to increase, add more to.",,no,,0,,2026-12-06T14:03:47
+ilo-00076-1,ilo-00076,1,ADDADDIAY,,,var. of ADDAYDIAY.,,no,,0,,2026-12-06T14:03:48
+ilo-00077-1,ilo-00077,1,ADDADTA,,,var. of ADDAYTA.,,no,,0,,2026-12-06T14:03:49
+ilo-00078-1,ilo-00078,1,ADDADTOY,,,var. of ADDAYTOY.,,no,,0,,2026-12-06T14:03:50
+ilo-00079-1,ilo-00079,1,ADDAG,v.,/MANG-:-AN/,"to put weight on so as to press (it) down, to lie ",,no,,0,,2026-12-06T14:03:59
+ilo-00079-2,ilo-00079,2,ADDAG,v.,/MANGI-: I-/,"to lay on, to put or place on so as to press (it) ",,no,,0,,2026-12-06T14:03:59
+ilo-00080-1,ilo-00080,1,ADDAGIDIAY,,,pl. of ADDAYDIAY.,,no,,0,,2026-12-06T14:04:01
+ilo-00081-1,ilo-00081,1,ADDAGITA,,,pl. of ADDAYTA.,,no,,0,,2026-12-06T14:04:02
+ilo-00082-1,ilo-00082,1,ADDAGITOY,,,pl. of ADDAYTOY.,,no,,0,,2026-12-06T14:04:02
+ilo-00083-1,ilo-00083,1,ADDANI,,,var. of ADANI.,,no,,0,,2026-12-06T14:04:03
+ilo-00084-1,ilo-00084,1,ADDANG,v.,/AG-/,to move the legs so as to walk; to make a step; to,,no,,0,,2026-12-06T14:04:05
+ilo-00084-2,ilo-00084,2,ADDANG,v.,/MANG-:-EN/,to make it in one step; to go over or across by on,,no,,0,,2026-12-06T14:04:06
+ilo-00085-1,ilo-00085,1,ADDA-ADDANG,v.,/AG-/,"to walk with regular, measured steps; to walk step",,no,,0,,2026-12-06T14:04:08
+ilo-00086-1,ilo-00086,1,ADDAYDIAY,,,"there yonder (it) is, there yonder (they) are.",,no,,0,,2026-12-06T14:04:10
+ilo-00087-1,ilo-00087,1,ADDAYO,,,see under ADAYO.,,no,,0,,2026-12-06T14:04:12
+ilo-00088-1,ilo-00088,1,ADDAYTA,,,"there near you (it) is, there near you (they) are.",,no,,0,,2026-12-06T14:04:13
+ilo-00089-1,ilo-00089,1,ADDAYTOY,,,"here is, here are.",,no,,0,,2026-12-06T14:04:14
+ilo-00090-1,ilo-00090,1,ADDI,,,pl. of 1ADI.,,no,,0,,2026-12-06T14:04:15
+ilo-00091-1,ilo-00091,1,ADI,n.,,[pl.,,no,,0,,2026-12-06T14:04:29
+ilo-00091-2,ilo-00091,2,ADI,v.,/AG-/,to have a younger brother or sister.,,no,,0,,2026-12-06T14:04:30
+ilo-00091-3,ilo-00091,3,ADI,v.,/AG-/,to treat a younger brother or sister or anyone you,,no,,0,,2026-12-06T14:04:31
+ilo-00092-1,ilo-00092,1,ADING,n.,,affectionate or endearing form of ADI.,,no,,0,,2026-12-06T14:04:32
+ilo-00093-1,ilo-00093,1,ADI,,,"var. of MADI, usually used with AG- or NAG-.",,no,,0,,2026-12-06T14:04:33
+ilo-00094-1,ilo-00094,1,ADIAY,,,var. (dial.) of DAYDIAY.,,no,,0,,2026-12-06T14:04:36
+ilo-00095-1,ilo-00095,1,ADIGI,n.,,"post, pillar.",,no,,0,,2026-12-06T14:04:36
+ilo-00095-2,ilo-00095,2,ADIGI,v.,/MANG-:-AN/,to put a post or posts to; to provide with posts.,,no,,0,,2026-12-06T14:04:37
+ilo-00095-3,ilo-00095,3,ADIGI,v.,/MANGI-: I-/,"to use as post, to put or place as post.",,no,,0,,2026-12-06T14:04:38
+ilo-00096-1,ilo-00096,1,"ADIN, ADINO",,,var. of SADINO.,,no,,0,,2026-12-06T14:04:39
+ilo-00097-1,ilo-00097,1,ADING,,,see under ADING.,,no,,0,,2026-12-06T14:04:40
+ilo-00098-1,ilo-00098,1,ADIPEN,n.,,slave; servant.,,no,,0,,2026-12-06T14:04:42
+ilo-00098-2,ilo-00098,2,ADIPEN,v.,/MANG-:-EN/,to enslave; to force (someone) to serve free.,,no,,0,,2026-12-06T14:04:43
+ilo-00099-1,ilo-00099,1,ADIWARA,v.,/AG-/,"to spread, diffuse.",,no,,0,,2026-12-06T14:04:44
+ilo-00100-1,ilo-00100,1,ADMINISTRASION,n.,,administration.,,no,,0,,2026-12-06T14:04:45
+ilo-00101-1,ilo-00101,1,ADOBO,n.,,"a meat dish consisting usually of pork, beef or ch",,yes,Prepared Foods and Drinks,0,,2026-12-06T14:04:50
+ilo-00101-2,ilo-00101,2,ADOBO,v.,/AG-/,to cook this dish.,,yes,Food Preparation and Cooking,0,,2026-12-06T14:04:53
+ilo-00101-3,ilo-00101,3,ADOBO,v.,/MANG-:-EN/,to cook as such.,,yes,Food Preparation and Cooking,0,,2026-12-06T14:04:54
+ilo-00102-1,ilo-00102,1,ADTA,,,var. of ADDAYTA.,,no,,0,,2026-12-06T14:04:58
+ilo-00103-1,ilo-00103,1,ADTOY,,,var. of ADDAYTOY.,,no,,0,,2026-12-06T14:04:58
+ilo-00104-1,ilo-00104,1,ADU,adj.,/NAG-/,"many, much, plenty, numerous.",,no,,0,,2026-12-06T14:05:01
+ilo-00105-1,ilo-00105,1,AG-,,,"active verbalizing prefix with diverse meanings, s",,no,,0,,2026-12-06T14:05:03
+ilo-00106-1,ilo-00106,1,AG--INN-,,,same as AG--INN--AN 1.,,no,,0,,2026-12-06T14:05:05
+ilo-00107-1,ilo-00107,1,AG--INN-AK,,,1. to do the action denoted by the stem to each ot,,no,,0,,2026-12-06T14:05:07
+ilo-00108-1,ilo-00108,1,AGKA--AN,,,to cause or allow oneself to undergo or suffer the,,no,,0,,2026-12-06T14:05:09
+ilo-00109-1,ilo-00109,1,AGKAI-,,,to suffer or show the state or condition expressed,,no,,0,,2026-12-06T14:05:10
+ilo-00110-1,ilo-00110,1,AGKARA-,,,to suffer or do repeatedly the action indicated by,,no,,0,,2026-12-06T14:05:11
+ilo-00111-1,ilo-00111,1,AGKARAI-,,,same as AGKARA-.,,no,,0,,2026-12-06T14:05:12
+ilo-00112-1,ilo-00112,1,AGPA-,,,active causative: to cause the action indicated by,,no,,0,,2026-12-06T14:05:12
+ilo-00113-1,ilo-00113,1,AGPAKA-,,,to cause (someone) to suffer the effect of the act,,no,,0,,2026-12-06T14:05:12
+ilo-00114-1,ilo-00114,1,AGTAGI-,,,see under TAGI-.,,no,,0,,2026-12-06T14:05:13
+ilo-00115-1,ilo-00115,1,AG-,,,a plural noun prefix which has at least two meanin,,no,,0,,2026-12-06T14:05:15
+ilo-00116-1,ilo-00116,1,AG-,,,"+ R2, a noun prefix with the meaning: one who sell",,no,,0,,2026-12-06T14:05:16
+ilo-00117-1,ilo-00117,1,AG-,,,a prefix which forms adverbs of time with temporal,,no,,0,,2026-12-06T14:05:17
+ilo-00118-1,ilo-00118,1,AGA-,,,a noun prefix which means: to smell like the thing,,no,,0,,2026-12-06T14:05:18
+ilo-00119-1,ilo-00119,1,AGA-,,,var. of PAGA-.,,no,,0,,2026-12-06T14:05:18
+ilo-00120-1,ilo-00120,1,AGAABALAYAN,,,pl. of AGABALAYAN.,,no,,0,,2026-12-06T14:05:19
+ilo-00121-1,ilo-00121,1,AGAAL,,,var. of AGAL.,,no,,0,,2026-12-06T14:05:20
+ilo-00122-1,ilo-00122,1,AGAAMA,,,pl. of AGAMA.,,no,,0,,2026-12-06T14:05:22
+ilo-00123-1,ilo-00123,1,AGABALAYAN,,,see under ABALAYAN.,,no,,0,,2026-12-06T14:05:23
+ilo-00124-1,ilo-00124,1,AGABIRAT,,,see under ABIRAT.,,no,,0,,2026-12-06T14:05:24
+ilo-00125-1,ilo-00125,1,AGADDAYO,,,see under ADAYO.,,no,,0,,2026-12-06T14:05:25
+ilo-00126-1,ilo-00126,1,AGAL,v.,/AG-/,"to moan, wail, whine (because of pain or hardship)",,no,,0,,2026-12-06T14:05:27
+ilo-00127-1,ilo-00127,1,AGAMA,,,see under AMA.,,no,,0,,2026-12-06T14:05:29
+ilo-00128-1,ilo-00128,1,AGAP,v.,/AG-/,"to cut something into thin slices, to slice someth",,yes,Food Preparation and Cooking,0,,2026-12-06T14:05:34
+ilo-00128-2,ilo-00128,2,AGAP,v.,/MANG-:-EN/,"to cut into thin slices, to cut thinly.",,yes,Food Preparation and Cooking,0,,2026-12-06T14:05:37
+ilo-00129-1,ilo-00129,1,AGARUP,adv.,,"1. seemingly, apparently; to seem or appear. 2. al",,no,,0,,2026-12-06T14:05:39
+ilo-00130-1,ilo-00130,1,AGAS,n.,,"medicine, remedy, cure.",,no,,0,,2026-12-06T14:05:40
+ilo-00130-2,ilo-00130,2,AGAS,v.,"/AG-, MANG-:-AN/","to treat with medicine, medicate on, cure (a wound",,no,,0,,2026-12-06T14:05:43
+ilo-00131-1,ilo-00131,1,MANGNGAGAS,n.,,"physician, doctor.",,no,,0,,2026-12-06T14:05:44
+ilo-00132-1,ilo-00132,1,AGASEN; AGASEM,,,"AGASEN YO [with plural actor], just imagine.",,no,,0,,2026-12-06T14:05:45
+ilo-00133-1,ilo-00133,1,AGASSAWA,,,see under ASAWA.,,no,,0,,2026-12-06T14:05:46
+ilo-00134-1,ilo-00134,1,AGASSIDEG,,,see under ASIDEG.,,no,,0,,2026-12-06T14:05:48
+ilo-00135-1,ilo-00135,1,AGATOL,n.,,"an edible, fresh water crab living mostly in a hol",,yes,Food Ingredients,0,,2026-12-06T14:05:52
+ilo-00136-1,ilo-00136,1,AGAW,v.,"/-UM-, MANG-:-EN/","to snatch off or away, take or carry away by force",,no,,0,,2026-12-06T14:05:54
+ilo-00137-1,ilo-00137,1,AGAWA,adj.,/NA-/,"diligent, assiduous, industrious, eager.",,no,,0,,2026-12-06T14:05:57
+ilo-00137-2,ilo-00137,2,AGAWA,v.,"/AC-, -UM-/","to be diligent, assiduous, industrious, eager.",,no,,0,,2026-12-06T14:05:58
+ilo-00137-3,ilo-00137,3,AGAWA,v.,/-UM-:-AN/,"to hasten, hurry up, be fast.",,no,,0,,2026-12-06T14:05:59
+ilo-00138-1,ilo-00138,1,AGAY-AYAM,,,see under AYAM.,,no,,0,,2026-12-06T14:06:00
+ilo-00139-1,ilo-00139,1,AGDAMA,,,see under DAMA.,,no,,0,,2026-12-06T14:06:01
+ilo-00140-1,ilo-00140,1,AGDAN,n.,,ladder; flight of steps; stairs; staircase.,,no,,0,,2026-12-06T14:06:02
+ilo-00140-2,ilo-00140,2,AGDAN,v.,/MANG-:-AN/,to provide with a ladder or stairs; to put or add ,,no,,0,,2026-12-06T14:06:04
+ilo-00141-1,ilo-00141,1,AGEK,n.,,kiss.,,no,,0,,2026-12-06T14:06:05
+ilo-00141-2,ilo-00141,2,AGEK,v.,/MANG-:-AN/,[= AGKAN] to kiss.,,no,,0,,2026-12-06T14:06:06
+ilo-00142-1,ilo-00142,1,AGEP,v.,"/-UM-, MANG-:-EN/",to kiss.,,no,,0,,2026-12-06T14:06:07
+ilo-00143-1,ilo-00143,1,AGI-,,,active transitive verbalizing prefix.,,no,,0,,2026-12-06T14:06:10
+ilo-00144-1,ilo-00144,1,AGIPA-,,,causative of AGI-.,,no,,0,,2026-12-06T14:06:11
+ilo-00145-1,ilo-00145,1,AGIINA,,,pl. of AGINA.,,no,,0,,2026-12-06T14:06:13
+ilo-00146-1,ilo-00146,1,AGIING,v.,/-UM-/,"to be timid, shy, bashful.",,no,,0,,2026-12-06T14:06:14
+ilo-00147-1,ilo-00147,1,AGIN-+ R2,,,a verbalizing prefix with the meaning: to pretend ,,no,,0,,2026-12-06T14:06:17
+ilo-00148-1,ilo-00148,1,AGINA,,,see under INA.,,no,,0,,2026-12-06T14:06:18
+ilo-00149-1,ilo-00149,1,AGING,n.,,remote or Isolated and unfrequented place; hidden ,,no,,0,,2026-12-06T14:06:20
+ilo-00150-1,ilo-00150,1,"AGINGGA, AGINGGANA",,,see under INGGA.,,no,,0,,2026-12-06T14:06:20
+ilo-00151-1,ilo-00151,1,AGIS,v.,"/AG-, MANG-:-AN/","to make narrower or less wide, to remove part of a",,no,,0,,2026-12-06T14:06:22
+ilo-00151-2,ilo-00151,2,AGIS,v.,/MANG-:-EN/,to cut or remove part of along lengthwise edge(s).,,no,,0,,2026-12-06T14:06:45
+ilo-00152-1,ilo-00152,1,AGIWARWARNAK,,,see under WARNAK.,,no,,0,,2026-12-06T14:06:47
+ilo-00153-1,ilo-00153,1,AGKA-,,,a verbalizing prefix used with numerals to form fr,,no,,0,,2026-12-06T14:06:48
+ilo-00154-1,ilo-00154,1,AGKAN,,,= AGEK + -AN.,,no,,0,,2026-12-06T14:06:49
+ilo-00155-1,ilo-00155,1,AGLALO,,,see under LALO.,,no,,0,,2026-12-06T14:06:50
+ilo-00156-1,ilo-00156,1,AGLIKMOT,,,see under LIKMOT.,,no,,0,,2026-12-06T14:06:51
+ilo-00157-1,ilo-00157,1,AGLIPAY,n.,,a Church founded in the Philippines by Gregorio Ag,,no,,0,,2026-12-06T14:06:52
+ilo-00158-1,ilo-00158,1,AGLIPAYANO,n.,,a member of the AGLIPAYAN Church.,,no,,0,,2026-12-06T14:06:54
+ilo-00159-1,ilo-00159,1,AGNANAYON,adv.,,"always, eternally; eternal, perpetual.",,no,,0,,2026-12-06T14:06:55
+ilo-00160-1,ilo-00160,1,AGNEB,adj.,/NA-/,"damp, moist, humid, slightly wet.",,no,,0,,2026-12-06T14:07:16
+ilo-00160-2,ilo-00160,2,AGNEB,v.,/AG-/,"to become damp, moist, humid, slightly wet.",,no,,0,,2026-12-06T14:07:18
+ilo-00161-1,ilo-00161,1,AGOO,n.,,a kind of tree resembling the pine tree.,,no,,0,,2026-12-06T14:07:20
+ilo-00162-1,ilo-00162,1,AGOSTO,n.,,August.,,no,,0,,2026-12-06T14:07:21
+ilo-00163-1,ilo-00163,1,AGPALPALAMA,n.,,"beggar, pauper, indigent.",,no,,0,,2026-12-06T14:07:25
+ilo-00164-1,ilo-00164,1,AGPALPALIMOS,,,see under LIMOS.,,no,,0,,2026-12-06T14:07:26
+ilo-00165-1,ilo-00165,1,AGPAPAN,,,see under PAPAN.,,no,,0,,2026-12-06T14:07:28
+ilo-00166-1,ilo-00166,1,AGPAYSO,,,see under PAYSO.,,no,,0,,2026-12-06T14:07:29
+ilo-00167-1,ilo-00167,1,AGRAMAN,,,see under RAMAN.,,no,,0,,2026-12-06T14:07:30
+ilo-00168-1,ilo-00168,1,AGRIKULTURA,n.,,agriculture.,,no,,0,,2026-12-06T14:08:07
+ilo-00169-1,ilo-00169,1,AGSAW,v.,/MANG-:-EN/,"to collect, gather, glean, scoop whatever is left.",,no,,0,,2026-12-06T14:09:00
+ilo-00170-1,ilo-00170,1,AGSIPUD,prep.,,"because of, on account of, due to.",,no,,0,,2026-12-06T14:09:01
+ilo-00171-1,ilo-00171,1,AGSIPUD TA,conj.,,"because, since, for the reason or cause that.",,no,,0,,2026-12-06T14:09:02
+ilo-00172-1,ilo-00172,1,AGSIT,n.,,layer of nipa leaves or cogon grass used for thatc,,no,,0,,2026-12-06T14:09:16
+ilo-00173-1,ilo-00173,1,AGTURAY,,,see under TURAY.,,no,,0,,2026-12-06T14:09:17
+ilo-00174-1,ilo-00174,1,AGTUTUBO,,,see under TUBO.,,no,,0,,2026-12-06T14:09:18
