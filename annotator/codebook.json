@@ -1,0 +1,16 @@
+[
+  {"name": "Food Ingredients",
+   "definition": "Raw food items, including fruits, vegetables, grains, meat, fish, and seafood."},
+  {"name": "Prepared Foods and Drinks",
+   "definition": "Dishes, meals, snacks, desserts, delicacies, and beverages."},
+  {"name": "Food Preparation and Cooking",
+   "definition": "Activities and techniques involving food preparation, processing, cooking, and preservation."},
+  {"name": "Kitchen Tools and Equipment",
+   "definition": "Utensils, cookware, and instruments used in preparing, cooking, storing, or serving food."},
+  {"name": "Eating and Drinking",
+   "definition": "Actions and practices associated with consuming food and beverages."},
+  {"name": "Food Characteristics",
+   "definition": "Terms describing taste, texture, smell, appearance, freshness, and food condition."},
+  {"name": "Food Production and Harvesting",
+   "definition": "Activities involving food cultivation, fishing, gathering, and harvesting."}
+]
