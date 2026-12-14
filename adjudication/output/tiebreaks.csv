@@ -1,0 +1,484 @@
+﻿row_id,entry_id,sense,headword,pos,affix,definition_start,annotator,is_culinary,category,unsure,note,timestamp
+ilo-00029-1,ilo-00029,1,ABBONG,n.,,"cover, lid.",,no,,0,,2026-12-13T16:51:53
+ilo-00029-2,ilo-00029,2,ABBONG,v.,"/AG-, MANG-:-AN/","to cover (face, pot, hole, etc.).",,no,,0,,2026-12-13T16:51:54
+ilo-00029-3,ilo-00029,3,ABBONG,v.,/MANGI-: I-/,"to cover with, use to cover.",,no,,0,,2026-12-13T16:51:54
+ilo-00029-4,ilo-00029,4,ABBONG,v.,/MA--AN/,"to be covered with, be screened off by.",,no,,0,,2026-12-13T16:51:55
+ilo-00230-2,ilo-00230,2,ALAY-AY,adj.,/NA-/,"soft and tender, soft and gentle, soft and slow.",,no,,0,,2026-12-13T16:52:07
+ilo-00241-1,ilo-00241,1,ALEP-EP,n.,,"plaster, bandage; poultice, anodyne; also, a piece",,no,,0,,2026-12-13T16:52:15
+ilo-00246-1,ilo-00246,1,ALIBONGOBONG,n.,,"vapor, steam.",,no,,0,,2026-12-13T16:54:30
+ilo-00267-1,ilo-00267,1,ALIMUKENG,n.,,"a variety of thin-skinned, small, greenish banana.",,yes,Food Ingredients,0,,2026-12-13T16:54:45
+ilo-00270-1,ilo-00270,1,ALINAMNAM,v.,/MANG-:-EN/,to enjoy with much pleasure; to relish.,,yes,Eating and Drinking,0,,2026-12-13T18:14:38
+ilo-00273-1,ilo-00273,1,ALINO,v.,/MA-/,"to have one’s teeth sensitive, to feel a tingling ",,no,,0,,2026-12-13T16:55:37
+ilo-00273-2,ilo-00273,2,ALINO,v.,/MAKA-: MA-/,to cause one’s teeth to become sensitive or feel p,,no,,0,,2026-12-13T16:55:42
+ilo-00291-1,ilo-00291,1,ALISU,n.,,a kind of fish whose meat is very much esteemed.,,yes,Food Ingredients,0,,2026-12-13T16:56:00
+ilo-00299-1,ilo-00299,1,ALLAGAT,,,"a shrub or vine with long, soft leaves and red flo",,yes,Food Ingredients,0,,2026-12-13T16:56:38
+ilo-00306-1,ilo-00306,1,ALLID,n.,,"paste, beeswax.",,no,,0,,2026-12-13T16:57:01
+ilo-00321-1,ilo-00321,1,ALSA,v.,/-UM-/,"to rise up (as dough); to rise up in arms, revolt.",,yes,Food Preparation and Cooking,0,,2026-12-13T16:57:25
+ilo-00321-2,ilo-00321,2,ALSA,v.,/MANG-:-EN/,"to raise up, lift up, heave.",,yes,Food Preparation and Cooking,0,,2026-12-13T16:57:54
+ilo-00333-1,ilo-00333,1,ALUKON,n.,,a kind of tree whose flowers are eaten.,,yes,Food Ingredients,0,,2026-12-13T16:58:13
+ilo-00367-1,ilo-00367,1,AMBULIGAN,n.,,corncob.,,yes,Food Preparation and Cooking,0,,2026-12-13T16:58:37
+ilo-00389-1,ilo-00389,1,AMNAW,adj.,/NA-/,"weak, flat (wine, liquor, food, etc.).",,yes,Food Characteristics,0,,2026-12-13T16:58:48
+ilo-00396-1,ilo-00396,1,AMPAW,n.,,a kind of native sweet made of glutinous rice powd,,yes,Prepared Foods and Drinks,0,,2026-12-13T16:58:56
+ilo-00456-1,ilo-00456,1,ANIS,n.,,anise.,,yes,Food Ingredients,0,,2026-12-13T16:59:44
+ilo-00483-1,ilo-00483,1,ANUP,v.,/AG-/,to hunt wild animals usually with dogs and guns or,,yes,Food Production and Harvesting,0,,2026-12-13T17:00:00
+ilo-00483-2,ilo-00483,2,ANUP,v.,/MANG-:-EN/,"to hunt usually with dogs and guns, or bows and ar",,yes,Food Production and Harvesting,0,,2026-12-13T17:00:11
+ilo-00490-1,ilo-00490,1,ANGDOD,adj.,/NA-/,"having offensive odor: said of animals, men, milk,",,yes,Food Characteristics,0,,2026-12-13T17:00:55
+ilo-00502-1,ilo-00502,1,ANGLEM,n.,,"smoke or smell of smoke of burning cloth, paper, e",,no,,0,,2026-12-13T17:01:20
+ilo-00507-2,ilo-00507,2,ANGOT,adj.,/NA-/,"having a strong, offensive smell, ill-smelling, st",,yes,Food Characteristics,0,,2026-12-13T17:02:45
+ilo-00508-1,ilo-00508,1,ANGREN,,,= ANGER + -EN.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:03:01
+ilo-00515-2,ilo-00515,2,ANGTIT,adj.,/NA-/,having the stench of this.,,no,,0,,2026-12-13T17:03:54
+ilo-00525-1,ilo-00525,1,APAN,n.,,bait.,,no,,0,,2026-12-13T17:04:51
+ilo-00525-2,ilo-00525,2,APAN,v.,/MANG-:-AN/,to put a bait on.,,no,,0,,2026-12-13T17:04:52
+ilo-00525-3,ilo-00525,3,APAN,v.,/MANGI-: I-/,"to put as bait, to use as bait.",,no,,0,,2026-12-13T17:04:52
+ilo-00535-1,ilo-00535,1,APIN,n.,,"any leaf or pieces of leaf, usually of the banana,",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:05:43
+ilo-00561-1,ilo-00561,1,APRO,n.,,"bile, gall.",,yes,Food Ingredients,0,,2026-12-13T17:05:48
+ilo-00564-1,ilo-00564,1,APUG,n.,,lime.,,yes,Food Ingredients,0,,2026-12-13T17:05:51
+ilo-00568-1,ilo-00568,1,ARADO,n.,,plow.,,no,,0,,2026-12-13T17:05:55
+ilo-00568-2,ilo-00568,2,ARADO,v.,/AG-/,"to plow, to use a plow.",,no,,0,,2026-12-13T17:05:57
+ilo-00568-3,ilo-00568,3,ARADO,v.,/MANG-:-EN/,"to plow, to use a plow on.",,no,,0,,2026-12-13T17:05:58
+ilo-00584-1,ilo-00584,1,ARARAWAN,n.,,"an edible, soft-winged insect that lives in wet pl",,yes,Food Ingredients,0,,2026-12-13T17:06:17
+ilo-00639-1,ilo-00639,1,ARMANG,,,var. of ARAMANG.,,yes,Food Ingredients,0,,2026-12-13T17:06:24
+ilo-00656-1,ilo-00656,1,ARTEK,n.,,drunkard.,,no,,0,,2026-12-13T17:06:32
+ilo-00672-1,ilo-00672,1,ARUN,n.,,burning firewood.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:06:40
+ilo-00673-1,ilo-00673,1,ARURUB,v.,/MANG-:-EN/,"to gulp, swallow, drink in big gulps.",,yes,Eating and Drinking,0,,2026-12-13T17:07:01
+ilo-00676-1,ilo-00676,1,PAARUYOT,v.,/MANG-:-AN/,to drain.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:07:11
+ilo-00682-1,ilo-00682,1,ASANG,n.,,gill.,,yes,Food Ingredients,0,,2026-12-13T17:07:29
+ilo-00719-1,ilo-00719,1,ATA,adj.,/NA-/,"1. green, immature, not ripe. 2. not thoroughly co",,yes,Food Characteristics,0,,2026-12-13T17:07:36
+ilo-00732-1,ilo-00732,1,ATIAN,v.,/MANG-:-AN/,"to dry out, to remove the water of by letting it f",,yes,Food Preparation and Cooking,0,,2026-12-13T17:07:41
+ilo-00732-2,ilo-00732,2,ATIAN,v.,/MA--AN/,[= MAATIANAN or MATIANAN] to be dried out or empti,,yes,Food Preparation and Cooking,0,,2026-12-13T17:07:43
+ilo-00799-2,ilo-00799,2,BAAW,v.,"/AG-, -UM-/","1. to lose heat; to cool off. 2. abate, decrease, ",,yes,Food Preparation and Cooking,0,,2026-12-13T17:08:09
+ilo-00799-3,ilo-00799,3,BAAW,n.,,"leftover rice, cold rice.",,yes,Prepared Foods and Drinks,0,,2026-12-13T17:08:23
+ilo-00803-2,ilo-00803,2,BINABAI,n.,,"a capon, a castrated rooster, especially one fatte",,no,,0,,2026-12-13T17:08:53
+ilo-00809-1,ilo-00809,1,BABUY,n.,,"1. pig, hog, swine. 2. a person regarded as acting",,no,,0,,2026-12-13T17:09:25
+ilo-00830-3,ilo-00830,3,BAGAS,v.,/AG-/,to have substance or content; to develop seeds or ,,yes,Food Production and Harvesting,0,,2026-12-13T17:09:37
+ilo-00847-1,ilo-00847,1,BAGNET,v.,/MANG-:-EN/,"to dry, to cause to become dry.",,no,,0,,2026-12-13T17:09:55
+ilo-00867-1,ilo-00867,1,BAKA,n.,,"cow, bull, ox; cattle; beef.",,no,,0,,2026-12-13T17:09:59
+ilo-00916-1,ilo-00916,1,BALAY,v.,/AG-/,"to curdle, coagulate, solidify (as lard or cooking",,yes,Food Characteristics,0,,2026-12-13T17:10:20
+ilo-00919-1,ilo-00919,1,BALBAL,v.,/MANG-:-AN/,"to rinse or wash lightly, clean with water.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:10:56
+ilo-00936-1,ilo-00936,1,BALIKUTSA,n.,,"a coil of string of soft, white-yellowish sugar.",,yes,Prepared Foods and Drinks,0,,2026-12-13T17:11:04
+ilo-00941-1,ilo-00941,1,BALINO,n.,,water lily.,,no,,0,,2026-12-13T17:11:33
+ilo-00946-1,ilo-00946,1,BALISONGSONG,n.,,"funnel, cone, especially one made of paper or a le",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:12:03
+ilo-00946-2,ilo-00946,2,BALISONGSONG,v.,/AG-/,"to make a funnel or cone, especially using a piece",,yes,Food Preparation and Cooking,0,,2026-12-13T17:12:06
+ilo-00946-3,ilo-00946,3,BALISONGSONG,v.,/MANG-:-EN/,to make or shape into a funnel or cone.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:12:07
+ilo-00951-1,ilo-00951,1,BALITUNGEG,v.,/-EN/,"to be worm-eaten, to become affected with blight: ",,no,,0,,2026-12-13T17:13:34
+ilo-00976-2,ilo-00976,2,BALON,v.,/AG-:-EN/,"to have or carry as provision, to provide oneself ",,no,,0,,2026-12-13T17:14:16
+ilo-00976-3,ilo-00976,3,BALON,v.,/MANG-:-AN/,[= MAMALUN] to carry provisions or supplies to.,,no,,0,,2026-12-13T17:14:20
+ilo-01009-1,ilo-01009,1,BANIAS,n.,,"a large lizard, a kind of iguana whose eggs and me",,yes,Food Ingredients,0,,2026-12-13T17:14:44
+ilo-01054-1,ilo-01054,1,BANGIR; BANGBANGIR,adj.,,having some parts cooked and other parts uncooked:,,yes,Food Characteristics,0,,2026-12-13T17:15:00
+ilo-01054-2,ilo-01054,2,BANGIR; BANGBANGIR,v.,/AG-/,to be like this: said of boiled or steamed rice.,,yes,Food Characteristics,0,,2026-12-13T17:15:31
+ilo-01056-1,ilo-01056,1,BANGKAG,n.,,"1. vacant, uncultivated land. 2. a piece of land p",,yes,Food Production and Harvesting,0,,2026-12-13T17:15:38
+ilo-01065-1,ilo-01065,1,BANGLIG,adj.,/NA-/,"having the stench of rancid oil, lard, etc.",,yes,Food Characteristics,0,,2026-12-13T17:15:50
+ilo-01066-1,ilo-01066,1,BANGLO,adj.,/NA-/,"fragrant, sweet-smelling, sweetscented, odoriferou",,yes,Food Characteristics,0,,2026-12-13T17:16:01
+ilo-01066-2,ilo-01066,2,BANGLO,v.,/-UM-/,,,no,,0,,2026-12-13T17:16:40
+ilo-01070-1,ilo-01070,1,BANGSAL,n.,,an annex to the kitchen consisting of a kind of pl,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:17:27
+ilo-01074-1,ilo-01074,1,BAOG,adj.,/NA-/,1. spoiled or rotten due to lack of air and moistu,,yes,Food Characteristics,0,,2026-12-13T17:17:35
+ilo-01082-1,ilo-01082,1,BARA,n.,,lung.,,yes,Food Ingredients,0,,2026-12-13T17:17:45
+ilo-01090-1,ilo-01090,1,BARANGABANG,,/MANGI-: I-/,to put on or cover with hot ashes or live embers o,,yes,Food Preparation and Cooking,0,,2026-12-13T17:18:03
+ilo-01098-1,ilo-01098,1,BARBAKUA,v.,/MANG-:-EN/,or,,no,,0,,2026-12-13T17:18:23
+ilo-01138-1,ilo-01138,1,BARUSBUS,v.,/AG-/,"1. to produce new shoots or buds, to sprout again,",,yes,Food Production and Harvesting,0,,2026-12-13T17:18:42
+ilo-01177-1,ilo-01177,1,BATENG,n.,,"a large, coarse, rectangular net used in hunting.",,yes,Food Production and Harvesting,0,,2026-12-13T17:18:49
+ilo-01177-2,ilo-01177,2,BATENG,v.,/AG-/,to hunt wild animals with a net.,,yes,Food Production and Harvesting,0,,2026-12-13T17:18:51
+ilo-01177-4,ilo-01177,4,BATENG,v.,/MAKA-: MA--AN/,to hunt or catch with a net.,,yes,Food Production and Harvesting,0,,2026-12-13T17:18:52
+ilo-01186-1,ilo-01186,1,BATIL,v.,"/AG-, MANG-:-EN/","to beat, stir.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:19:00
+ilo-01187-1,ilo-01187,1,BATILLOG,n.,,testicle.,,yes,Food Ingredients,0,,2026-12-13T17:19:10
+ilo-01224-4,ilo-01224,4,BAYAG,n.,,1. the generic name for late rice. 2. any plant th,,yes,Food Production and Harvesting,0,,2026-12-13T17:19:25
+ilo-01231-1,ilo-01231,1,BAYENGBENG,adj.,/-IMM-/,full and elongated: said especially of fruits.,,yes,Food Characteristics,0,,2026-12-13T17:19:36
+ilo-01232-1,ilo-01232,1,BAYENGYENG,n.,,a bamboo container consisting of one or several in,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:20:10
+ilo-01233-1,ilo-01233,1,BAYO,v.,/AG-/,to pound rice (PAGAY) in a mortar (ALSONG) with a ,,yes,Food Preparation and Cooking,0,,2026-12-13T17:20:19
+ilo-01233-2,ilo-01233,2,BAYO,v.,"/AG-, MANG-:-EN/","to pound, especially rice in a mortar with a pestl",,yes,Food Preparation and Cooking,0,,2026-12-13T17:20:21
+ilo-01241-2,ilo-01241,2,BAYYABAS,v.,/AG-/,to pick guavas.,,yes,Food Production and Harvesting,0,,2026-12-13T17:20:25
+ilo-01249-1,ilo-01249,1,BEGGANG,n.,,"ember, live coal.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:21:34
+ilo-01249-2,ilo-01249,2,BEGGANG,v.,/AG-/,to glow like ember or live coal.,,no,,0,,2026-12-13T17:22:08
+ilo-01255-1,ilo-01255,1,BEKKEL,n.,,kidney.,,no,,0,,2026-12-13T17:22:50
+ilo-01262-1,ilo-01262,1,BELLAD,v.,/-UM-/,[= BUMLAD] to swell due to being soaked or boiled ,,yes,Food Preparation and Cooking,0,,2026-12-13T17:23:04
+ilo-01270-1,ilo-01270,1,BENNAL,n.,,sugarcane juice.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:23:55
+ilo-01290-1,ilo-01290,1,BETTEK,n.,,"1. a strip of bamboo, vine or the like used for bi",,no,,0,,2026-12-13T17:24:38
+ilo-01290-2,ilo-01290,2,BETTEK,v.,/MANG-:-EN/,to tie or bundle especially stalks of rice and lea,,no,,0,,2026-12-13T17:24:42
+ilo-01305-1,ilo-01305,1,BIGAO,n.,,"a large, circular or oval, shallow basket made of ",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:24:47
+ilo-01318-3,ilo-01318,3,BIIT,n.,,the generic name for early rice.,,yes,Food Ingredients,0,,2026-12-13T17:26:23
+ilo-01344-1,ilo-01344,1,BIN-I,n.,,"seedling, seeds kept for the next planting season.",,yes,Food Production and Harvesting,0,,2026-12-13T17:25:01
+ilo-01348-1,ilo-01348,1,BINUBUDAN,,,see under BUBUD.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:26:48
+ilo-01350-1,ilo-01350,1,BINULLALO,,,see BULLALO.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:26:58
+ilo-01364-2,ilo-01364,2,BIRABID,n.,/MA-/,to feel dizzy and feverish due to eating this.,,yes,Eating and Drinking,0,,2026-12-13T17:27:45
+ilo-01383-1,ilo-01383,1,BISIN,n.,,hunger.,,yes,Eating and Drinking,0,,2026-12-13T17:27:49
+ilo-01383-2,ilo-01383,2,BISIN,v.,/MA-/,to be hungry.,,yes,Eating and Drinking,0,,2026-12-13T17:27:50
+ilo-01383-3,ilo-01383,3,BISIN,v.,/AG-/,to go hungry.,,yes,Eating and Drinking,0,,2026-12-13T17:27:51
+ilo-01383-4,ilo-01383,4,BISIN,v.,/MANG-:-EN/,"to cause or allow to go hungry, to starve.",,yes,Eating and Drinking,0,,2026-12-13T17:27:52
+ilo-01383-5,ilo-01383,5,BISIN,v.,/MA--AN/,"to suffer hunger, to go hungry.",,yes,Eating and Drinking,0,,2026-12-13T17:27:53
+ilo-01411-1,ilo-01411,1,BITUKA,n.,,stomach.,,yes,Food Ingredients,0,,2026-12-13T17:27:59
+ilo-01415-1,ilo-01415,1,BOA,n.,,1. the betel-nut or areca-nut palm (Areca catechu.,,yes,Food Ingredients,0,,2026-12-13T17:28:24
+ilo-01429-1,ilo-01429,1,BOLABOLA,n.,,1. a ball of sewing thread usually wound on a bobb,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:28:43
+ilo-01435-1,ilo-01435,1,BOOT,n.,,"mold, mildew.",,yes,Food Characteristics,0,,2026-12-13T17:28:49
+ilo-01435-2,ilo-01435,2,BOOT,v.,/-EN/,to be attacked by mold or mildew.,,yes,Food Characteristics,0,,2026-12-13T17:28:51
+ilo-01458-1,ilo-01458,1,BUBO,n.,,a kind of large or small bow net made of bamboo wh,,yes,Food Production and Harvesting,0,,2026-12-13T17:28:59
+ilo-01461-1,ilo-01461,1,BUBUD,n.,,yeast.,,yes,Food Ingredients,0,,2026-12-13T17:29:00
+ilo-01468-2,ilo-01468,2,BUGAS,v.,/AG-/,to develop (its) core: said of fruits.,,no,,0,,2026-12-13T17:29:07
+ilo-01470-1,ilo-01470,1,BUGAYONG,n.,,"1. a slender, leguminous vine with seeds which are",,yes,Food Ingredients,0,,2026-12-13T17:29:22
+ilo-01477-1,ilo-01477,1,BUGNAY,n.,,"a kind of tree which bears round, acidic, edible f",,yes,Food Ingredients,0,,2026-12-13T17:29:34
+ilo-01491-2,ilo-01491,2,BUKEL,adj.,/-AN/,having many seeds.,,yes,Food Characteristics,0,,2026-12-13T17:29:48
+ilo-01527-1,ilo-01527,1,BULIG,n.,,one whole stem or cluster of banana fruits; this c,,yes,Food Ingredients,0,,2026-12-13T17:30:17
+ilo-01539-1,ilo-01539,1,BULONG,n.,,leaf.,,yes,Food Ingredients,0,,2026-12-13T17:31:05
+ilo-01566-1,ilo-01566,1,BUNUBON,n.,,"seedling, a plant grown from a seed for transplant",,no,,0,,2026-12-13T17:31:16
+ilo-01566-2,ilo-01566,2,BUNUBON,v.,/AG-/,to grow plants from seeds for transplanting; to so,,no,,0,,2026-12-13T17:31:48
+ilo-01568-2,ilo-01568,2,BUNGA,v.,/AG-/,to bear fruits.,,yes,Food Production and Harvesting,0,,2026-12-13T17:31:55
+ilo-01568-3,ilo-01568,3,BUNGA,v.,/MANG-:-EN/,or,,no,,0,,2026-12-13T17:31:58
+ilo-01568-4,ilo-01568,4,BUNGA,v.,/MANGI-: I-/,"to bear, result to, lead to.",,yes,Food Production and Harvesting,0,,2026-12-13T17:32:21
+ilo-01577-1,ilo-01577,1,BUNGLUG,adj.,/NA-/,"having the stench of rancid oil, lard, etc.",,yes,Food Characteristics,0,,2026-12-13T17:32:26
+ilo-01581-1,ilo-01581,1,BUNGSOT,adj.,/NA-/,"rotten, spoiled, decomposing, putrid, foul.",,yes,Food Characteristics,0,,2026-12-13T17:32:27
+ilo-01581-2,ilo-01581,2,BUNGSOT,v.,/MANG-:-EN/,"to cause to rot, become spoiled, putrid, foul.",,no,,0,,2026-12-13T17:32:51
+ilo-01582-1,ilo-01582,1,BUNGTOT,,,var. of BUNGSOT.,,yes,Food Characteristics,0,,2026-12-13T17:33:02
+ilo-01585-1,ilo-01585,1,BURAK,v.,"/AG-, MANG-:-EN/","to shake in order to collect the fish, shrimps, cr",,yes,Food Production and Harvesting,0,,2026-12-13T17:33:21
+ilo-01596-1,ilo-01596,1,BURIAS,n.,,"a young hog usually less than a year old, shoat.",,no,,0,,2026-12-13T17:33:24
+ilo-01603-2,ilo-01603,2,BURO,v.,/AG-/,to make this.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:33:44
+ilo-01661-2,ilo-01661,2,DADANG,v.,/MANGI-: I-/,"to heat, warm.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:34:00
+ilo-01662-1,ilo-01662,1,DADAPILAN,,,see under DAPIL.,,yes,Food Production and Harvesting,0,,2026-12-13T17:34:04
+ilo-01707-1,ilo-01707,1,DAKLIS,n.,,a kind of seine used for fishing in the sea near t,,yes,Food Production and Harvesting,0,,2026-12-13T17:34:15
+ilo-01710-1,ilo-01710,1,DALAG,n.,,a kind of fresh water mudfish.,,yes,Food Ingredients,0,,2026-12-13T17:34:20
+ilo-01713-1,ilo-01713,1,DALAGUDUG,n.,,a kind of tree whose branches are used for fencing,,no,,0,,2026-12-13T17:34:39
+ilo-01719-1,ilo-01719,1,DALAYAP,n.,,1. a kind of citrus tree (Citrus lima. 2. a fruit ,,yes,Food Ingredients,0,,2026-12-13T17:34:44
+ilo-01721-1,ilo-01721,1,DALAYUDOY,v.,/AG-/,"to be spongy, pulpy: said of meat, fish, fruits, e",,yes,Food Characteristics,0,,2026-12-13T17:34:54
+ilo-01747-1,ilo-01747,1,DAMAHUANA,,,demijohn.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:35:38
+ilo-01753-1,ilo-01753,1,DAMILI,n.,,earthenware.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:35:41
+ilo-01761-1,ilo-01761,1,DAMORTIS,n.,,a leguminous tree with spiny branches and turgid p,,yes,Food Ingredients,0,,2026-12-13T17:35:45
+ilo-01771-1,ilo-01771,1,DANUM,n.,,water.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:35:56
+ilo-01772-1,ilo-01772,1,DINANUMAN,n.,,a dish consisting of roasted fish boiled in water ,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:36:04
+ilo-01796-1,ilo-01796,1,DAPILAG,n.,,"a kind of shallow basket, more or less resembling ",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:36:09
+ilo-01800-1,ilo-01800,1,DAPOGAN,n.,,the part of a stove or fireplace before the hearth,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:36:16
+ilo-01802-1,ilo-01802,1,DARA,n.,,blood.,,yes,Food Ingredients,0,,2026-12-13T17:36:25
+ilo-01832-1,ilo-01832,1,DARONDON,adj.,,producing a second crop: said of fruit bearing tre,,yes,Food Production and Harvesting,0,,2026-12-13T17:36:41
+ilo-01833-1,ilo-01833,1,DAROY,adj.,/NA-/,"thin, watery, weak: said of gruel, chocolate, soup",,yes,Food Characteristics,0,,2026-12-13T17:37:01
+ilo-01840-1,ilo-01840,1,DASAR,v.,/MANG-:-AN/,to set (the table) for eating.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:37:09
+ilo-01840-2,ilo-01840,2,DASAR,v.,/MANGI-: I-/,to set out or prepare for use.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:37:15
+ilo-01857-1,ilo-01857,1,DAWA,n.,,"an ear of grain, especially of rice; spike.",,no,,0,,2026-12-13T17:37:26
+ilo-01857-2,ilo-01857,2,DAWA,v.,/AG-/,to develop spikes: said especially of rice.,,no,,0,,2026-12-13T17:37:28
+ilo-01929-1,ilo-01929,1,DERDER,v.,/MANG-:-EN/,"to cause to become pulpy by beating, cooking, etc.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:37:35
+ilo-01966-1,ilo-01966,1,PADIGO,v.,/MANG-:-AN/,"[= MAMADIGO, MANGPADIGO] to share one’s food (with",,yes,Eating and Drinking,0,,2026-12-13T17:37:45
+ilo-01966-2,ilo-01966,2,PADIGO,v.,/MANGI-: I-/,to share (a portion of one’s food) (with another).,,yes,Eating and Drinking,0,,2026-12-13T17:37:50
+ilo-01971-1,ilo-01971,1,DIKET,n.,,1. sticky or glutinous rice. 2. sticky variety of ,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:38:00
+ilo-01991-1,ilo-01991,1,DINGPIL,v.,/MANG-:-EN/,"to press, squeeze.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:38:29
+ilo-01993-1,ilo-01993,1,DINGOEN,n.,,"animals, especially hogs, raised for meat.",,yes,Food Production and Harvesting,0,,2026-12-13T17:38:54
+ilo-01999-2,ilo-01999,2,DIPPIG,n.,,a kind of banana which is flat in shape.,,yes,Food Ingredients,0,,2026-12-13T17:39:07
+ilo-02028-1,ilo-02028,1,DODOL,n.,,"a kind of pudding made of rice, either ground or p",,yes,Prepared Foods and Drinks,0,,2026-12-13T17:39:13
+ilo-02041-1,ilo-02041,1,DODOOMEN,adj.,,rice near maturity whose grain is already fully fo,,yes,Food Characteristics,0,,2026-12-13T17:39:26
+ilo-02071-1,ilo-02071,1,DUKYANG,n.,,a kind of small clam found in brooks and rivers.,,yes,Food Ingredients,0,,2026-12-13T17:39:32
+ilo-02117-3,ilo-02117,3,DUTDUT,v.,/MANG-:-AN/,"to remove the feather of, to dress (a chicken, etc",,yes,Food Preparation and Cooking,0,,2026-12-13T17:39:40
+ilo-02121-1,ilo-02121,1,DUYDUY,v.,/MANG-:-EN/,to mash.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:39:47
+ilo-02162-1,ilo-02162,1,EPPES,adj.,,1. without any content or substance: said especial,,yes,Food Characteristics,0,,2026-12-13T17:39:58
+ilo-02223-1,ilo-02223,1,GAMAT,n.,,"1. tendril. 2. arm of cuttlefish, octopus, etc.",,yes,Food Ingredients,0,,2026-12-13T17:40:11
+ilo-02268-1,ilo-02268,1,GAPAGAP,v.,/MANG-:-EN/,to cut into thin slices with a knife moving it as ,,yes,Food Preparation and Cooking,0,,2026-12-13T17:40:17
+ilo-02299-1,ilo-02299,1,GASANG,adj.,/NA-/,"hot: producing a burning sensation in the mouth, t",,yes,Food Characteristics,0,,2026-12-13T17:40:19
+ilo-02310-1,ilo-02310,1,GATAS,n.,,milk.,,yes,Food Ingredients,0,,2026-12-13T17:40:23
+ilo-02311-1,ilo-02311,1,MARAGATAS,adj.,,resembling milk.,,no,,0,,2026-12-13T17:40:33
+ilo-02341-1,ilo-02341,1,GEDGED,v.,/MANG-:-EN/,to cut with a knife but with motions as though usi,,yes,Food Preparation and Cooking,0,,2026-12-13T17:40:37
+ilo-02349-2,ilo-02349,2,GERRET,v.,/MANG-:-EN/,to slice; to cut into slices.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:40:39
+ilo-02370-1,ilo-02370,1,GILINGAN,n.,,"grinder, mill.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:40:43
+ilo-02398-1,ilo-02398,1,GUBANG,adj.,/-IMM-/,"burnt, charred.",,yes,Food Characteristics,0,,2026-12-13T17:40:45
+ilo-02436-1,ilo-02436,1,GURGURMUT,n.,,roots of the BALLAIBA which are eaten.,,yes,Food Ingredients,0,,2026-12-13T17:41:05
+ilo-02438-1,ilo-02438,1,GURMUT,,,see GURGURMUT.,,no,,0,,2026-12-13T17:41:13
+ilo-02513-1,ilo-02513,1,IDOS,v.,/MANG-:-EN/,to spoon; to take up with or as with a spoon.,,yes,Eating and Drinking,0,,2026-12-13T17:41:23
+ilo-02535-1,ilo-02535,1,IKAB,v.,/AG-/,to eat something surreptitiously or secretly.,,yes,Eating and Drinking,0,,2026-12-13T17:41:32
+ilo-02535-2,ilo-02535,2,IKAB,v.,/MANG-:-EN/,to eat surreptitiously or secretly.,,yes,Eating and Drinking,0,,2026-12-13T17:41:33
+ilo-02538-1,ilo-02538,1,IKDAL,n.,,"fishbone, or something similar to it, caught in th",,yes,Eating and Drinking,0,,2026-12-13T17:41:45
+ilo-02538-2,ilo-02538,2,IKDAL,v.,/MA--AN/,to have a fishbone or something similar caught in ,,yes,Eating and Drinking,0,,2026-12-13T17:41:47
+ilo-02539-1,ilo-02539,1,IKET,n.,,"any net used for catching fish, shrimps, etc.",,yes,Food Production and Harvesting,0,,2026-12-13T17:41:50
+ilo-02572-2,ilo-02572,2,IMAS,v.,/-UM-/,to become like this.,,no,,0,,2026-12-13T17:41:56
+ilo-02593-1,ilo-02593,1,IMOKO,n.,,a small knife.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:42:00
+ilo-02652-1,ilo-02652,1,INNAW,v.,/AG-/,"to wash plates, bowls, and other things used in ea",,yes,Food Preparation and Cooking,0,,2026-12-13T17:42:06
+ilo-02652-2,ilo-02652,2,INNAW,v.,/AG-:-AN/,to wash (things used in eating a meal).,,yes,Food Preparation and Cooking,0,,2026-12-13T17:42:09
+ilo-02691-2,ilo-02691,2,INGEL,adj.,/NA-/,"strong: said of liquors, tobacco, etc.",,yes,Food Characteristics,0,,2026-12-13T17:42:12
+ilo-02720-1,ilo-02720,1,IRIID,v.,/AG-:-EN/,"to crush, grind.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:42:18
+ilo-02721-2,ilo-02721,2,IRIK,v.,/AG-/,separate rice grains from the harvested stalks esp,,yes,Food Production and Harvesting,0,,2026-12-13T17:42:27
+ilo-02721-3,ilo-02721,3,IRIK,v.,/AG-:-EN/,"to separate the grains of (harvested rice), to thr",,yes,Food Production and Harvesting,0,,2026-12-13T17:42:32
+ilo-02722-1,ilo-02722,1,IRIK-IRIK,v.,/MANG-:-EN/,to step on or trample someone moving the feet as w,,yes,Food Production and Harvesting,0,,2026-12-13T17:42:40
+ilo-02727-1,ilo-02727,1,INIRUBAN,n.,,the rice resulting from such action.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:42:50
+ilo-02733-1,ilo-02733,1,ISIIS,v.,/MANG-:-EN/,to sift (flour).,,yes,Food Preparation and Cooking,0,,2026-12-13T17:42:56
+ilo-02776-2,ilo-02776,2,ITLOG,v.,/AG-/,to lay an egg.,,yes,Food Production and Harvesting,0,,2026-12-13T17:43:04
+ilo-02776-3,ilo-02776,3,ITLOG,v.,/MANGI-: I-/,to lay (an egg or eggs).,,yes,Food Production and Harvesting,0,,2026-12-13T17:43:05
+ilo-02780-1,ilo-02780,1,ITTA,n.,,"in milled rice, unhusked grains mixed with the hus",,yes,Food Ingredients,0,,2026-12-13T17:43:10
+ilo-02780-2,ilo-02780,2,ITTA,v.,/AG-/,"in milled rice, to remove remaining unhusked grain",,yes,Food Preparation and Cooking,0,,2026-12-13T17:43:12
+ilo-02780-3,ilo-02780,3,ITTA,v.,/MANG-:-AN/,to remove unhusked grains from (milled rice).,,yes,Food Preparation and Cooking,0,,2026-12-13T17:43:13
+ilo-02781-1,ilo-02781,1,ITTIP,n.,,crust of rice found at the bottom of the pot; it i,,yes,Food Characteristics,0,,2026-12-13T17:43:38
+ilo-02830-1,ilo-02830,1,KABASI,n.,,a kind of large marine fish whose meat is esteemed,,yes,Food Ingredients,0,,2026-12-13T17:43:43
+ilo-02842-1,ilo-02842,1,KABIBI,n.,,"a kind of very large, brown, lamellibranchiate mol",,yes,Food Ingredients,0,,2026-12-13T17:43:45
+ilo-02885-1,ilo-02885,1,KADKAD,v.,/MANG-:-AN/,to remove or rake off the ashes (of the stove).,,yes,Food Preparation and Cooking,0,,2026-12-13T17:44:00
+ilo-02891-1,ilo-02891,1,KAFE,,,var. of KAPE.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:44:12
+ilo-02926-1,ilo-02926,1,KALAMANSI,n.,,"1. a citrus tree. 2. also, the fruit of this.",,yes,Food Ingredients,0,,2026-12-13T17:44:19
+ilo-02927-1,ilo-02927,1,KALAMAY,n.,,"a kind of thick sweet made of rice flour, sugar, a",,yes,Prepared Foods and Drinks,0,,2026-12-13T17:44:22
+ilo-02930-2,ilo-02930,2,KALANGAKANG,v.,/-UM-/,to become like this.,,no,,0,,2026-12-13T17:44:33
+ilo-02930-3,ilo-02930,3,KALANGAKANG,v.,/AG-/,to be this.,,no,,0,,2026-12-13T17:44:37
+ilo-02945-1,ilo-02945,1,KALAWKAW,v.,/MANG-:-EN/,to stir (liquid) especially with the hand.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:44:47
+ilo-02974-1,ilo-02974,1,KALLAUTIT,n.,,"1. a kind of tree. 2. also, the fruit of this.",,yes,Food Ingredients,0,,2026-12-13T17:44:50
+ilo-02975-2,ilo-02975,2,KALLAWIT,v.,/MANG-:-EN/,to catch with a hook.,,yes,Food Production and Harvesting,0,,2026-12-13T17:44:57
+ilo-03003-1,ilo-03003,1,KALUNKON,v.,/AG-/,to clear the dining table after a meal.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:45:01
+ilo-03003-2,ilo-03003,2,KALUNKON,v.,/MANG-:-EN/,"to gather or stack up and put away (object, especi",,yes,Food Preparation and Cooking,0,,2026-12-13T17:45:09
+ilo-03023-1,ilo-03023,1,KAMATIS,n.,,tomato.,,yes,Food Ingredients,0,,2026-12-13T17:45:13
+ilo-03023-2,ilo-03023,2,KAMATIS,v.,/AG-/,to become swollen big and soft like a tomato: said,,no,,0,,2026-12-13T17:45:38
+ilo-03044-1,ilo-03044,1,KAMKAMPILAN,n.,,1. a tree bearing big pods. 2. a fruit of this.,,yes,Food Ingredients,0,,2026-12-13T17:45:41
+ilo-03062-1,ilo-03062,1,KAMPIT,n.,,kitchen knife.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:45:45
+ilo-03092-1,ilo-03092,1,KANEN,,,= KAAN + -EN.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:45:48
+ilo-03098-1,ilo-03098,1,KANKANEN,,,see under KANEN.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:45:52
+ilo-03122-1,ilo-03122,1,KAP,n.,,cup.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:45:54
+ilo-03142-1,ilo-03142,1,KAPPI,n.,,a kind of small edible fresh-water crab.,,yes,Food Ingredients,0,,2026-12-13T17:45:59
+ilo-03168-1,ilo-03168,1,KARAS,v.,/AG-/,to catch fish by bailing or scooping water from th,,yes,Food Production and Harvesting,0,,2026-12-13T17:46:02
+ilo-03182-1,ilo-03182,1,KAREMKEM,v.,"/AG-, MANG-:-EN/",to crush or grind with the teeth.,,yes,Eating and Drinking,0,,2026-12-13T17:46:07
+ilo-03203-1,ilo-03203,1,KARMAY,n.,,1. a kind of tree. 2. the fruit of this tree.,,yes,Food Ingredients,0,,2026-12-13T17:46:10
+ilo-03229-1,ilo-03229,1,KARUY,v.,,to take out (something soft) with or as with a sco,,yes,Food Preparation and Cooking,0,,2026-12-13T17:46:26
+ilo-03341-1,ilo-03341,1,KELNAT,v.,"/AG-, MANG-:-EN/",to parboil (a vegetable).,,yes,Food Preparation and Cooking,0,,2026-12-13T17:46:29
+ilo-03343-1,ilo-03343,1,KEMKEM,v.,/MANG-:-EN/,"to chew, masticate.",,yes,Eating and Drinking,0,,2026-12-13T17:46:32
+ilo-03367-1,ilo-03367,1,INPAKSET,n.,,burned or scorched rice or meat.,,yes,Food Characteristics,0,,2026-12-13T17:46:39
+ilo-03384-1,ilo-03384,1,KIBKIB,v.,/AG-/,to nibble.,,yes,Eating and Drinking,0,,2026-12-13T17:46:41
+ilo-03384-2,ilo-03384,2,KIBKIB,v.,/MANG-:-EN/,"to eat in small bits, to nibble.",,yes,Eating and Drinking,0,,2026-12-13T17:46:42
+ilo-03384-3,ilo-03384,3,KIBKIB,v.,/MANG-:-AN/,to nibble a part of.,,yes,Eating and Drinking,0,,2026-12-13T17:46:44
+ilo-03405-1,ilo-03405,1,KILAW,v.,"/AG-, MANG-:-EN/",to eat (meat or fish) raw or uncooked or half cook,,yes,Eating and Drinking,0,,2026-12-13T17:47:24
+ilo-03414-1,ilo-03414,1,KILNET,adj.,/NA-/,"thick and sticky, gluey.",,yes,Food Characteristics,0,,2026-12-13T17:47:44
+ilo-03415-1,ilo-03415,1,KILO,v.,"/AG-, MANG-:-EN/",to weigh in a weighing machine.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:47:55
+ilo-03416-1,ilo-03416,1,PAGKILOAN,n.,,a weighing machine.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:47:57
+ilo-03433-1,ilo-03433,1,KINTAL,adj.,/NA-/,sticky and firm: said of the meat of a squash.,,yes,Food Characteristics,0,,2026-12-13T17:48:04
+ilo-03441-1,ilo-03441,1,KIRAOS,,,var. (dial.) of KIRAOD.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:48:19
+ilo-03458-1,ilo-03458,1,KIRRIIT,v.,/-UM-/,to dry up under the sun.,,no,,0,,2026-12-13T17:48:38
+ilo-03458-2,ilo-03458,2,KIRRIIT,v.,/MANG-:-EN/,to dry up (e.g. a fruit) under the sun.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:48:58
+ilo-03459-2,ilo-03459,2,KIRUS,v.,/MANG-:-EN/,to scrape off.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:49:01
+ilo-03479-1,ilo-03479,1,KITKIT,v.,/MANG-:-EN/,"to gnaw, nibble.",,yes,Eating and Drinking,0,,2026-12-13T17:49:02
+ilo-03483-1,ilo-03483,1,KIWAR,v.,/MANG-:-EN/,"to stir in order to mix, to turn over.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:49:21
+ilo-03535-1,ilo-03535,1,KOPA,n.,,"cup, goblet.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:49:27
+ilo-03537-1,ilo-03537,1,KOPITA,n.,,a small cup or goblet.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:49:28
+ilo-03650-1,ilo-03650,1,KULLUONG,n.,,1. a large hollowed-out log in which rice is pound,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:49:51
+ilo-03683-1,ilo-03683,1,KUNUT,v.,/MANG-:-EN/,"to suck, chew.",,yes,Eating and Drinking,0,,2026-12-13T17:49:55
+ilo-03727-1,ilo-03727,1,KUSEL,adj.,/NA-/,half-cooked: said of rice and rice cakes.,,yes,Food Characteristics,0,,2026-12-13T17:49:58
+ilo-03733-1,ilo-03733,1,KUSINERA,n.,,a female cook.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:50:16
+ilo-03734-1,ilo-03734,1,KUSINERO,n.,,a cook especially a male one.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:50:17
+ilo-03756-1,ilo-03756,1,KUT-IM,v.,/AG-/,to remove the shell of rice or nuts with the teeth,,yes,Eating and Drinking,0,,2026-12-13T17:50:29
+ilo-03760-2,ilo-03760,2,KUTSARA,v.,/AG-/,to use a spoon especially in eating.,,yes,Eating and Drinking,0,,2026-12-13T17:50:40
+ilo-03760-3,ilo-03760,3,KUTSARA,v.,/MANG-:-EN/,1. to take with a spoon. 2. to hit with a spoon.,,yes,Eating and Drinking,0,,2026-12-13T17:50:44
+ilo-03794-1,ilo-03794,1,LABAY,n.,,cooked rice with broth mixed in it.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:50:55
+ilo-03824-1,ilo-03824,1,LADDIT,v.,/MANG-:-EN/,"1. to crush, crumble, grind. 2. to gin (cotton).",,yes,Food Preparation and Cooking,0,,2026-12-13T17:51:10
+ilo-03825-1,ilo-03825,1,LADEK,n.,,"scum of coconut, the solid particles formed with t",,yes,Food Ingredients,0,,2026-12-13T17:51:20
+ilo-03855-1,ilo-03855,1,LAKATAN,n.,,a variety of thick-skinned yellow banana.,,yes,Food Ingredients,0,,2026-12-13T17:51:24
+ilo-03877-1,ilo-03877,1,LAMBONG,v.,/MANGI-: I-/,to boil in plain water: said especially of vegetab,,yes,Food Preparation and Cooking,0,,2026-12-13T17:51:30
+ilo-03879-1,ilo-03879,1,LAMES,n.,,fish.,,yes,Food Ingredients,0,,2026-12-13T17:51:37
+ilo-03893-2,ilo-03893,2,LAMUT,v.,/MANG-:-EN/,to eat in a coarse manner: a derogatory term.,,yes,Eating and Drinking,0,,2026-12-13T17:51:54
+ilo-03894-1,ilo-03894,1,LAMUYOT,adj.,/NA-/,soft and smooth.,,yes,Food Characteristics,0,,2026-12-13T17:52:10
+ilo-03894-2,ilo-03894,2,LAMUYOT,v.,/-UM-/,to become this.,,yes,Food Characteristics,0,,2026-12-13T17:52:12
+ilo-03904-1,ilo-03904,1,LANIT,adj.,/NA-/,"oily, greasy.",,yes,Food Characteristics,0,,2026-12-13T17:52:18
+ilo-03924-1,ilo-03924,1,LANGGUSTI,n.,,a sack usually made of maguey fiber and usually us,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:52:22
+ilo-03959-1,ilo-03959,1,LASAW,adj.,/NA-/,"thin, watery (as chocolate),",,yes,Food Characteristics,0,,2026-12-13T17:53:01
+ilo-03993-3,ilo-03993,3,LAWIN,v.,/MA--AN/,to be caught with hook and line.,,yes,Food Production and Harvesting,0,,2026-12-13T17:53:05
+ilo-04004-1,ilo-04004,1,LAYET,adj.,/NA-/,"withered, wilted: said of plants and fruits.",,yes,Food Characteristics,0,,2026-12-13T17:53:11
+ilo-04011-2,ilo-04011,2,LEBBEK,v.,/MA-/,"to be pounded, smashed, crushed.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:53:22
+ilo-04012-1,ilo-04012,1,LEBBUAK,v.,/-UM-/,[= LUMBUAK] to boil.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:53:25
+ilo-04028-1,ilo-04028,1,LENGNGA,n.,,the sesame (Sesamum orientale).,,yes,Food Ingredients,0,,2026-12-13T17:53:30
+ilo-04029-1,ilo-04029,1,LEP-AK,v.,/MANG-:-EN/,to wrench off or separate at the joint.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:53:43
+ilo-04030-1,ilo-04030,1,LEPPAK,n.,,stalk of taro.,,yes,Food Ingredients,0,,2026-12-13T17:53:46
+ilo-04086-1,ilo-04086,1,LILITSUNEN,,,see under LITSON.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:53:58
+ilo-04093-1,ilo-04093,1,LIMOG,v.,/MANG-:-EN/,"to dissolve, melt.",,yes,Food Preparation and Cooking,0,,2026-12-13T17:54:17
+ilo-04098-1,ilo-04098,1,LINAB,adj.,/NA-/,"oily, greasy.",,yes,Food Characteristics,0,,2026-12-13T17:54:21
+ilo-04118-1,ilo-04118,1,LINGTA,v.,"/AG-, MANG-:-EN/","to boil (fish, eggs, vegetables, etc.)-",,yes,Food Preparation and Cooking,0,,2026-12-13T17:54:25
+ilo-04118-2,ilo-04118,2,LINGTA,v.,/MA-/,to be boiled.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:54:26
+ilo-04141-1,ilo-04141,1,LITRO,n.,,a unit of dry measure; three of these make one SAL,,yes,Food Preparation and Cooking,0,,2026-12-13T17:54:45
+ilo-04143-1,ilo-04143,1,LILITSUNEN,adj.,,suitable for roasting: said of a pig.,,yes,Food Ingredients,0,,2026-12-13T17:55:03
+ilo-04172-1,ilo-04172,1,LUBI,v.,/AG-/,to make a kind of sticky sweet made of DIPPIG bana,,yes,Food Preparation and Cooking,0,,2026-12-13T17:55:12
+ilo-04172-2,ilo-04172,2,LUBI,v.,/MANG-:-EN/,to make into this kind of sweet.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:55:16
+ilo-04173-1,ilo-04173,1,LINUBIAN,n.,,this kind of sweet.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:55:18
+ilo-04180-1,ilo-04180,1,LUDEK,v.,/MA-/,to be partially or not fully cooked: said of rice.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:55:28
+ilo-04202-1,ilo-04202,1,LUKBAN,n.,,the pomelo (Citrus decumana).,,yes,Food Ingredients,0,,2026-12-13T17:55:30
+ilo-04234-1,ilo-04234,1,LUNGBOY,n.,,Java plum (Eugenia jambolana).,,yes,Food Ingredients,0,,2026-12-13T17:55:32
+ilo-04236-1,ilo-04236,1,LUNGLONG; LUNGLONGAN,,,n.pl. kitchen utensils.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:55:56
+ilo-04275-2,ilo-04275,2,LUTTOK,v.,/MA-/,to be cracked open.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:56:02
+ilo-04284-1,ilo-04284,1,MABOLO,n.,,1. a fruit-bearing tree (Diospyros discolor). 2. i,,yes,Food Ingredients,0,,2026-12-13T17:56:06
+ilo-04300-1,ilo-04300,1,MAIS,n.,,"corn, maize.",,yes,Food Ingredients,0,,2026-12-13T17:56:19
+ilo-04301-1,ilo-04301,1,MAKAN,n.,,"anything that can be eaten, an eatable thing.",,yes,Prepared Foods and Drinks,0,,2026-12-13T17:56:25
+ilo-04308-1,ilo-04308,1,MAKUPA,n.,,the Malay apple (Eugenia javanica).,,yes,Food Ingredients,0,,2026-12-13T17:56:28
+ilo-04346-1,ilo-04346,1,MAMON,n.,,a kind of soft bread.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:56:31
+ilo-04354-1,ilo-04354,1,MANDALA,n.,,a big heap of bundles of harvested rice.,,yes,Food Production and Harvesting,0,,2026-12-13T17:56:43
+ilo-04368-1,ilo-04368,1,MANSANILYA,n.,,"1. a kind of plant of the aster family, with scent",,yes,Food Ingredients,0,,2026-12-13T17:56:49
+ilo-04376-1,ilo-04376,1,MANGALDAW,,,= M-+ PANGALDAW.,,yes,Eating and Drinking,0,,2026-12-13T17:56:51
+ilo-04403-1,ilo-04403,1,MARSABA,adj.,,ripe and yellow: said of a tamarind fruit.,,yes,Food Characteristics,0,,2026-12-13T17:57:02
+ilo-04408-1,ilo-04408,1,MARUNGGAY,n.,,1. the horse-radish tree (Moringa oleifera). 2. it,,yes,Food Ingredients,0,,2026-12-13T17:57:04
+ilo-04453-1,ilo-04453,1,MEKMEK,v.,/MANG-:-EN/,to grind or pound into powder.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:57:14
+ilo-04454-1,ilo-04454,1,MELMEL,v.,/MANG-:-AN/,to fill the mouth of (with food).,,yes,Eating and Drinking,0,,2026-12-13T17:57:17
+ilo-04454-2,ilo-04454,2,MELMEL,v.,/MANGI-: I-/,"to use to fill (the mouth), to cram with.",,yes,Eating and Drinking,0,,2026-12-13T17:57:19
+ilo-04491-1,ilo-04491,1,MISMIS,adj.,/NA-/,"not being able to eat due to lack of appetite, shy",,yes,Eating and Drinking,0,,2026-12-13T17:57:29
+ilo-04512-1,ilo-04512,1,MUKMOK,n.,,food crumb.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:57:31
+ilo-04521-1,ilo-04521,1,MULMOL,v.,/AG-/,to hold something in the mouth without sucking.,,yes,Eating and Drinking,0,,2026-12-13T17:57:39
+ilo-04521-2,ilo-04521,2,MULMOL,v.,/MANG-:-AN/,to hold in the mouth without sucking.,,yes,Eating and Drinking,0,,2026-12-13T17:57:40
+ilo-04522-1,ilo-04522,1,MULUMOG,v.,/AG-/,"to rinse the mouth, to gargle.",,yes,Eating and Drinking,0,,2026-12-13T17:57:41
+ilo-04531-1,ilo-04531,1,MURKAT,n.,,food crumb that falls out of the plate to the tabl,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:57:44
+ilo-04531-2,ilo-04531,2,MURKAT,v.,/AG-/,to allow food crumbs to fall out of one’s plate.,,yes,Food Characteristics,0,,2026-12-13T17:57:46
+ilo-04598-1,ilo-04598,1,NAMNAM,v.,/MANG-:-EN/,"to taste, savor.",,yes,Eating and Drinking,0,,2026-12-13T17:57:52
+ilo-04599-1,ilo-04599,1,NANAM,n.,,"taste, savor, flavor.",,yes,Eating and Drinking,0,,2026-12-13T17:57:54
+ilo-04599-3,ilo-04599,3,NANAM,v.,/MANG-:-EN/,"to enjoy or relish (eating, sleeping, dancing, etc",,yes,Eating and Drinking,0,,2026-12-13T17:57:55
+ilo-04601-1,ilo-04601,1,NANGALDAW,,,pt. of MANGALDAW.,,yes,Eating and Drinking,0,,2026-12-13T17:57:57
+ilo-04604-1,ilo-04604,1,NANGKA,,,var. of LANGKA.,,yes,Food Ingredients,0,,2026-12-13T17:58:01
+ilo-04683-1,ilo-04683,1,NGALNGAL,v.,"/AG-, MANG-:-EN/","to chew, masticate.",,yes,Eating and Drinking,0,,2026-12-13T17:58:04
+ilo-04709-1,ilo-04709,1,NGETNGET,v.,/MANG-:-EN/,"to gnaw, tear off with the teeth.",,yes,Eating and Drinking,0,,2026-12-13T17:58:06
+ilo-04724-1,ilo-04724,1,NGURUNGOR,v.,"/AG-, MANG-:-EN/","to stab through the throat of, to cut at the throa",,yes,Food Preparation and Cooking,0,,2026-12-13T17:58:11
+ilo-04725-1,ilo-04725,1,NGUSAB,v.,/AG-/,to snap the jaws as when eating.,,yes,Eating and Drinking,0,,2026-12-13T17:58:19
+ilo-04735-1,ilo-04735,1,OREGANO,n.,,an aromatic green herb cultivated for spice and me,,yes,Food Ingredients,0,,2026-12-13T17:58:21
+ilo-04747-1,ilo-04747,1,PAARUYOT,,,see under ARUYOT.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:58:23
+ilo-04748-1,ilo-04748,1,PAATIAN,,,var. of ATIAN.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:58:25
+ilo-04763-1,ilo-04763,1,PABUREK,v.,"/AG-, AGI-, MANGI-: I-/",to boil.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:58:27
+ilo-04801-1,ilo-04801,1,PAGARUN,n.,,"any inflammable material, e.g. paper and shavings,",,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:58:33
+ilo-04805-1,ilo-04805,1,PAGAY,n.,,1. rice plant. 2. unhusked rice grain.,,yes,Food Production and Harvesting,0,,2026-12-13T17:58:37
+ilo-04809-1,ilo-04809,1,PAGBUNUBONAN,n.,,seedbed.,,no,,0,,2026-12-13T17:58:50
+ilo-04838-1,ilo-04838,1,PAKAN,,,= PA-+ KAAN: caus. of KAAN.,,yes,Eating and Drinking,0,,2026-12-13T17:58:52
+ilo-04859-1,ilo-04859,1,PAKO,n.,,a kind of edible fern (Athyrium esculentum).,,yes,Food Ingredients,0,,2026-12-13T17:58:58
+ilo-04864-1,ilo-04864,1,PAKSET,,,= PA-+ KESSET.,,yes,Food Preparation and Cooking,0,,2026-12-13T17:59:00
+ilo-04865-3,ilo-04865,3,PAKSIW,v.,/MANG-:-EN/,or,,no,,0,,2026-12-13T17:59:06
+ilo-04893-1,ilo-04893,1,PALATON,,,var. of PLATO.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T17:59:15
+ilo-04903-1,ilo-04903,1,PALET,adj.,/NA-/,"thick and sticky (as a liquid), gluey, syrupy, vis",,yes,Food Characteristics,0,,2026-12-13T17:59:19
+ilo-04910-1,ilo-04910,1,PALIKPIK,n.,,fin of fish.,,yes,Food Ingredients,0,,2026-12-13T17:59:24
+ilo-04924-1,ilo-04924,1,PALPA,v.,/AG-/,to rest after eating.,,yes,Eating and Drinking,0,,2026-12-13T17:59:27
+ilo-04924-2,ilo-04924,2,PALPA,v.,/M--AN/,[= MALPAAN] to be rested after eating.,,yes,Eating and Drinking,0,,2026-12-13T17:59:28
+ilo-04958-1,ilo-04958,1,PAMMIGAT,n.,,breakfast.,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:59:30
+ilo-04958-2,ilo-04958,2,PAMMIGAT,v.,/M-/,[= MAMMIGAT] to eat breakfast.,,yes,Eating and Drinking,0,,2026-12-13T17:59:31
+ilo-04958-3,ilo-04958,3,PAMMIGAT,v.,/M-:-AN/,to eat or have for breakfast.,,yes,Eating and Drinking,0,,2026-12-13T17:59:32
+ilo-04984-1,ilo-04984,1,PANDISAL,n.,,a bread about the size of a fist usually eaten for,,yes,Prepared Foods and Drinks,0,,2026-12-13T17:59:35
+ilo-05003-1,ilo-05003,1,PANUOS,adj.,/NA-/,"smelling like that of slightly burned substances, ",,yes,Food Characteristics,0,,2026-12-13T17:59:39
+ilo-05010-1,ilo-05010,1,PANGANAN,n.,,dining room.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:00:12
+ilo-05011-1,ilo-05011,1,PANGARUN,,,var. of PAGARUN.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:00:17
+ilo-05026-1,ilo-05026,1,PANGMALEM,n.,,"supper, early supper.",,yes,Prepared Foods and Drinks,0,,2026-12-13T18:00:20
+ilo-05026-2,ilo-05026,2,PANGMALEM,v.,/M-:-AN/,"to eat or have for supper, especially early supper",,yes,Eating and Drinking,0,,2026-12-13T18:00:22
+ilo-05030-1,ilo-05030,1,PANGRABII,n.,,"supper, evening meal.",,yes,Prepared Foods and Drinks,0,,2026-12-13T18:00:24
+ilo-05038-1,ilo-05038,1,PAPAIT,n.,,"the thick, bitter juice of the intestines of rumin",,yes,Food Ingredients,0,,2026-12-13T18:00:28
+ilo-05086-1,ilo-05086,1,PARIOK,,,see PARYOK.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:00:38
+ilo-05101-1,ilo-05101,1,PARTI,v.,/AG-/,to slaughter an animal.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:00:40
+ilo-05101-2,ilo-05101,2,PARTI,v.,/MANG-:-EN/,to slaughter.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:00:42
+ilo-05160-1,ilo-05160,1,PATÁ,n.,,bone marrow.,,yes,Food Ingredients,0,,2026-12-13T18:00:46
+ilo-05165-1,ilo-05165,1,PATANI,n.,,lima bean (Phaseolus lunatus).,,yes,Food Ingredients,0,,2026-12-13T18:00:48
+ilo-05181-1,ilo-05181,1,PATILAMBO,n.,,platter.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:01:03
+ilo-05190-1,ilo-05190,1,PATO,n.,,duck.,,no,,0,,2026-12-13T18:01:18
+ilo-05197-1,ilo-05197,1,PATUPAT,n.,,a kind of soft pudding made of glutinous rice; it ,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:01:21
+ilo-05226-1,ilo-05226,1,PEGPEG,n.,,small particle of rice.,,yes,Food Ingredients,0,,2026-12-13T18:01:25
+ilo-05284-1,ilo-05284,1,PIGAR,n.,,fin especially that of fish.,,yes,Food Ingredients,0,,2026-12-13T18:01:28
+ilo-05306-1,ilo-05306,1,PILIPIG,n.,,young rice grains which are pounded and husked aft,,yes,Food Ingredients,0,,2026-12-13T18:01:37
+ilo-05314-1,ilo-05314,1,PINABLAD,,,see under BELLAD.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:01:39
+ilo-05319-1,ilo-05319,1,PINDANG,n.,,dried or jerked meat or fish.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:01:43
+ilo-05319-3,ilo-05319,3,PINDANG,v.,/MA-/,to be dried by the heat of the sun.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:01:51
+ilo-05348-1,ilo-05348,1,PIRITO,,,var. of PRITO.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:01:53
+ilo-05380-1,ilo-05380,1,PITTIO,n.,,breast of chicken.,,yes,Food Ingredients,0,,2026-12-13T18:01:55
+ilo-05393-1,ilo-05393,1,PLATITO,n.,,"small plate, saucer.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:01:57
+ilo-05430-1,ilo-05430,1,PRITO,v.,"/AG-, MANG-:-EN/",or,,no,,0,,2026-12-13T18:02:00
+ilo-05430-4,ilo-05430,4,PRITO,adj.,,fried.,,yes,Food Characteristics,0,,2026-12-13T18:02:10
+ilo-05460-1,ilo-05460,1,PUGON,n.,,oven.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:02:12
+ilo-05463-2,ilo-05463,2,PUGPUG,v.,/MANGI-: I-/,to broil.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:02:20
+ilo-05463-3,ilo-05463,3,PUGPUG,v.,/MA--AN/,to be broiled.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:02:22
+ilo-05551-1,ilo-05551,1,PUROS,v.,"/AG-, MANG-:-EN/",to pick (a fruit).,,yes,Food Production and Harvesting,0,,2026-12-13T18:02:24
+ilo-05551-2,ilo-05551,2,PUROS,v.,/MA-/,to be picked: said of fruits.,,yes,Food Production and Harvesting,0,,2026-12-13T18:02:26
+ilo-05572-1,ilo-05572,1,PUSO,n.,,heart.,,yes,Food Ingredients,0,,2026-12-13T18:02:31
+ilo-05584-1,ilo-05584,1,PUTO,n.,,a kind of soft rice cake.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:02:34
+ilo-05618-1,ilo-05618,1,RAEP,v.,/AG-/,to transplant rice seedlings.,,no,,0,,2026-12-13T18:02:47
+ilo-05618-2,ilo-05618,2,RAEP,v.,/MANGI-: I-/,to transplant (rice seedlings).,,no,,0,,2026-12-13T18:02:49
+ilo-05618-3,ilo-05618,3,RAEP,v.,/MAKI-/,to transplant rice seedlings for someone.,,no,,0,,2026-12-13T18:02:50
+ilo-05639-1,ilo-05639,1,RAMÁN,n.,,"taste, flavor.",,yes,Eating and Drinking,0,,2026-12-13T18:03:08
+ilo-05639-2,ilo-05639,2,RAMÁN,v.,/-UM-:-AN/,"1. to taste, flavor. 2. usually with",,yes,Eating and Drinking,0,,2026-12-13T18:03:08
+ilo-05676-1,ilo-05676,1,RASYON,n.,,ration.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:03:17
+ilo-05676-2,ilo-05676,2,RASYON,v.,"/AG-, MANG-:-AN/",to ration to.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:03:19
+ilo-05676-3,ilo-05676,3,RASYON,v.,"/AGI-, MANGI-: I-/","to distribute as ration, to ration.",,yes,Prepared Foods and Drinks,0,,2026-12-13T18:03:25
+ilo-05695-1,ilo-05695,1,REDDEK,n.,,sparerib.,,yes,Food Ingredients,0,,2026-12-13T18:03:28
+ilo-05695-2,ilo-05695,2,REDDEK,v.,/MANG-:-EN/,"to cut into (smaller) parts or pieces, to cut up.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:03:47
+ilo-05710-1,ilo-05710,1,RUM,n.,,rum.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:03:50
+ilo-05725-1,ilo-05725,1,SABENG,n.,,the stench of some fruits.,,yes,Food Characteristics,0,,2026-12-13T18:03:53
+ilo-05725-2,ilo-05725,2,SABENG,adj.,/NA-/,stenchy.,,yes,Food Characteristics,0,,2026-12-13T18:03:57
+ilo-05732-1,ilo-05732,1,SABSAB,v.,"/AG-, MANG-:-EN/",1. to eat or chew noisily and voraciously. 2. to b,,yes,Eating and Drinking,0,,2026-12-13T18:04:01
+ilo-05738-1,ilo-05738,1,SABUNGANAY,n.,,the unopened flower cluster of the banana.,,yes,Food Ingredients,0,,2026-12-13T18:04:03
+ilo-05746-2,ilo-05746,2,SADIWA,v.,/-UM-/,,,no,,0,,2026-12-13T18:04:13
+ilo-05781-1,ilo-05781,1,SAGPAW,n.,,"meat, fish or shrimp mixed with vegetables in cook",,yes,Food Ingredients,0,,2026-12-13T18:04:23
+ilo-05836-1,ilo-05836,1,SALAKSAK,n.,,a kind of kingfisher.,,yes,Food Ingredients,0,,2026-12-13T18:04:28
+ilo-05875-1,ilo-05875,1,SALMUN,n.,,salmon.,,yes,Food Ingredients,0,,2026-12-13T18:04:30
+ilo-05884-1,ilo-05884,1,SALUG,n.,,"slip of sugar cane, upper part of sugar cane stalk",,yes,Food Ingredients,0,,2026-12-13T18:04:35
+ilo-05897-1,ilo-05897,1,SALUNGSUNG,v.,/MANG-:-EN/,to prepare a betel nut chew.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:04:38
+ilo-05898-1,ilo-05898,1,SALUP,n.,,dry measure equivalent to three liters.,,no,,0,,2026-12-13T18:04:47
+ilo-05898-2,ilo-05898,2,SALUP,v.,"/-UM-, MANG-:-EN/",to measure with this.,,no,,0,,2026-12-13T18:04:49
+ilo-05901-1,ilo-05901,1,SALUYOT,n.,,the jute or Jew’s mallow whose leaves are eaten.,,yes,Food Ingredients,0,,2026-12-13T18:04:52
+ilo-05906-2,ilo-05906,2,SAM-IT,v.,/-UM-/,,,no,,0,,2026-12-13T18:04:58
+ilo-05941-1,ilo-05941,1,SANGER,adj.,/NA-/,1. strong-smelling as wine. 2. brave.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:05:02
+ilo-05960-1,ilo-05960,1,SAPA,n.,,"residue, leavings of chewed betel.",,yes,Eating and Drinking,0,,2026-12-13T18:05:28
+ilo-05982-2,ilo-05982,2,SARABASAB,v.,/MANGI-: I-/,to roast or cook by putting near a fire.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:05:38
+ilo-05994-1,ilo-05994,1,SARANGSANG,adj.,/NA-/,"crispy, brittle, crunchy.",,yes,Food Characteristics,0,,2026-12-13T18:05:43
+ilo-06021-1,ilo-06021,1,SARUKANG,n.,,a pole with a basket-like contraption at its end u,,yes,Food Production and Harvesting,0,,2026-12-13T18:05:53
+ilo-06021-2,ilo-06021,2,SARUKANG,v.,"/AG-, MANG-:-EN/",to pick (mangoes) using this.,,yes,Food Production and Harvesting,0,,2026-12-13T18:05:55
+ilo-06041-1,ilo-06041,1,SAWSAW,v.,/MANGI-: I-/,"to dip, dunk in.",,yes,Eating and Drinking,0,,2026-12-13T18:06:00
+ilo-06051-1,ilo-06051,1,SAYAW,adj.,/NA-/,"thin, watery as chocolate, gruel, etc.",,yes,Food Characteristics,0,,2026-12-13T18:06:03
+ilo-06064-1,ilo-06064,1,SEGGET,n.,,water in which rice has been boiled.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:06:09
+ilo-06095-1,ilo-06095,1,SEPSEP,v.,"/-UM-, MANG-:-EN/","to sip, suck.",,yes,Eating and Drinking,0,,2026-12-13T18:06:11
+ilo-06122-1,ilo-06122,1,SIBUYAS,n.,,onion.,,yes,Food Ingredients,0,,2026-12-13T18:06:13
+ilo-06123-1,ilo-06123,1,SIBUYAS BUMBAY,,,a kind of big onion.,,yes,Food Ingredients,0,,2026-12-13T18:06:19
+ilo-06124-1,ilo-06124,1,SIDA,n.,,"side-dish, viand; any article of food that is eate",,yes,Prepared Foods and Drinks,0,,2026-12-13T18:06:26
+ilo-06124-2,ilo-06124,2,SIDA,v.,"/AG-, MANG-:-EN/",to have as this.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:06:30
+ilo-06129-1,ilo-06129,1,SIDUK,n.,,spoon.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:06:42
+ilo-06129-2,ilo-06129,2,SIDUK,v.,"/-UM-, MANG-:-EN/",to scoop with a spoon.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:06:52
+ilo-06133-1,ilo-06133,1,SIGAR,n.,,fish fin.,,yes,Food Ingredients,0,,2026-12-13T18:06:54
+ilo-06148-1,ilo-06148,1,SIIT,n.,,1. thorn. 2. fish bone.,,yes,Food Ingredients,0,,2026-12-13T18:06:57
+ilo-06148-2,ilo-06148,2,SIIT,v.,/AG-/,to remove fish bones.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:07:09
+ilo-06148-3,ilo-06148,3,SIIT,v.,/I--AN/,to remove the bones of (a fish).,,yes,Food Preparation and Cooking,0,,2026-12-13T18:07:10
+ilo-06148-4,ilo-06148,4,SIIT,v.,/MA--AN/,"to be pricked by a thorn, fish bone, or the like.",,yes,Eating and Drinking,0,,2026-12-13T18:07:21
+ilo-06174-1,ilo-06174,1,SIKSIK,n.,,"scale of fish, legs of birds and the like.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:07:33
+ilo-06177-1,ilo-06177,1,SILAMUT,v.,"/AG-, MANG-:-AN/",to lick clean.,,yes,Eating and Drinking,0,,2026-12-13T18:07:35
+ilo-06204-1,ilo-06204,1,SINAM-IT,n.,,"sweets, candy.",,yes,Prepared Foods and Drinks,0,,2026-12-13T18:07:38
+ilo-06217-1,ilo-06217,1,SINUBLAN,n.,,"a very large kettel or pot, bigger than the SILIAS",,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:07:42
+ilo-06254-1,ilo-06254,1,SIPUK,n.,,small heap of harvested rice.,,yes,Food Production and Harvesting,0,,2026-12-13T18:07:45
+ilo-06278-1,ilo-06278,1,SITSARUN,n.,,bacon rind.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:07:48
+ilo-06285-1,ilo-06285,1,SUA,n.,,pomelo.,,yes,Food Ingredients,0,,2026-12-13T18:07:52
+ilo-06291-1,ilo-06291,1,SUBBUAL,n.,,"shoot of the banana, sugar cane, etc.",,yes,Food Ingredients,0,,2026-12-13T18:07:56
+ilo-06310-2,ilo-06310,2,SUGPET,v.,/-UM-/,,,yes,Food Characteristics,0,,2026-12-13T18:08:05
+ilo-06314-1,ilo-06314,1,SUIKI,n.,,fish basket.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:08:09
+ilo-06316-2,ilo-06316,2,SUKA,v.,/MANG-:-AN/,to add this to.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:08:14
+ilo-06364-2,ilo-06364,2,SUNGRUD,v.,/MANG-:-AN/,"to add fuel, i.e. firewood, to.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:08:18
+ilo-06381-1,ilo-06381,1,SURBETES,n.,,ice-cream.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:08:21
+ilo-06398-1,ilo-06398,1,SUSUP,v.,"/-UM-, MANG-:-EN/","to suck, sip, inhale.",,yes,Eating and Drinking,0,,2026-12-13T18:08:24
+ilo-06402-1,ilo-06402,1,SUYA,v.,/MA-/,"to be tired of, to be cloyed.",,yes,Eating and Drinking,0,,2026-12-13T18:08:43
+ilo-06402-2,ilo-06402,2,SUYA,adj.,/MAKA-/,causing one to feel nauseated or cloyed.,,yes,Eating and Drinking,0,,2026-12-13T18:08:50
+ilo-06414-1,ilo-06414,1,TABA,n.,,fat of an animal; adipose tissue; bacon; suet; gre,,yes,Food Ingredients,0,,2026-12-13T18:08:53
+ilo-06414-2,ilo-06414,2,TABA,adj.,,"fat, fatty oily, unctuous, greasy; fertile, rich (",,yes,Food Characteristics,0,,2026-12-13T18:08:55
+ilo-06416-1,ilo-06416,1,TABAN,adj.,,"select, choice, exquisite, superior, of the best q",,yes,Food Characteristics,0,,2026-12-13T18:09:04
+ilo-06431-1,ilo-06431,1,TABUKUL,n.,,a casting net; a round casting net used in rivers ,,yes,Food Production and Harvesting,0,,2026-12-13T18:09:07
+ilo-06431-2,ilo-06431,2,TABUKUL,v.,"/AG-, MANG-:-AN/",to cast a net.,,yes,Food Production and Harvesting,0,,2026-12-13T18:09:08
+ilo-06431-3,ilo-06431,3,TABUKUL,v.,/MA--AN/,"to be caught by a net, said of fish.",,yes,Food Production and Harvesting,0,,2026-12-13T18:09:10
+ilo-06438-1,ilo-06438,1,TADTAD,adj.,/NA-/,"cut into pieces, etc.; covered with wounds, wounde",,yes,Food Preparation and Cooking,0,,2026-12-13T18:09:14
+ilo-06441-1,ilo-06441,1,TAEP,n.,,"chaff, husk (of rice); glume, husk, hull of grains",,yes,Food Ingredients,0,,2026-12-13T18:09:17
+ilo-06446-1,ilo-06446,1,TAGAANG,n.,,a kind of underground furnace similar to the ANAWA,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:09:22
+ilo-06451-1,ilo-06451,1,TAGBAT,v.,"/-UM-, MANG-:-EN/",to cut or hack with a big knife.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:09:44
+ilo-06463-1,ilo-06463,1,TAHU,n.,,a kind of delicatessen.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:09:48
+ilo-06504-1,ilo-06504,1,TALLAKEB,n.,,a basket-like contraption used in catching fish in,,yes,Food Production and Harvesting,0,,2026-12-13T18:10:03
+ilo-06504-2,ilo-06504,2,TALLAKEB,v.,"/AG-, MANG-:-AN/",to catch (fish) using this.,,yes,Food Production and Harvesting,0,,2026-12-13T18:10:04
+ilo-06523-1,ilo-06523,1,TAMNAY,adj.,/NA-/,"lacking salt, tasteless, insipid, flat.",,yes,Food Characteristics,0,,2026-12-13T18:10:07
+ilo-06546-1,ilo-06546,1,TANGKUY,n.,,1. a kind of vine with oval edible fruits. 2. the ,,yes,Food Ingredients,0,,2026-12-13T18:10:15
+ilo-06548-2,ilo-06548,2,TAPA,v.,/AG-/,to make this.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:10:26
+ilo-06548-3,ilo-06548,3,TAPA,v.,/MANG-:-EN/,to make into this.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:10:27
+ilo-06602-1,ilo-06602,1,TAYAB,n.,,"pot with wide mouth used for cooking vegetables, m",,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:10:32
+ilo-06660-1,ilo-06660,1,TILMUN,n.,,swallow of food or water.,,yes,Eating and Drinking,0,,2026-12-13T18:10:40
+ilo-06660-2,ilo-06660,2,TILMUN,v.,/MANG-:-EN/,to swallow.,,yes,Eating and Drinking,0,,2026-12-13T18:10:41
+ilo-06724-1,ilo-06724,1,TSIKO,n.,,1. a kind of fruit-bearing tree. 2. its fruit.,,yes,Food Ingredients,0,,2026-12-13T18:10:44
+ilo-06727-1,ilo-06727,1,TSUKULATE,n.,,chocolate.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:10:46
+ilo-06729-2,ilo-06729,2,TUBA,v.,/AG-/,to get juice from a palm tree.,,yes,Food Production and Harvesting,0,,2026-12-13T18:10:47
+ilo-06731-1,ilo-06731,1,TUBBUG,n.,,"juice, sap; any liquid secretion.",,yes,Food Ingredients,0,,2026-12-13T18:10:49
+ilo-06731-2,ilo-06731,2,TUBBUG,v.,/AG-/,"to secrete juice, sap, milk, etc.",,yes,Food Production and Harvesting,0,,2026-12-13T18:10:51
+ilo-06779-1,ilo-06779,1,TUNU,v.,/AG-/,"to broil, roast, toast.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:10:52
+ilo-06779-2,ilo-06779,2,TUNU,v.,/MANGI-: I-/,"to broil, roast, toast.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:10:54
+ilo-06784-1,ilo-06784,1,TUNGO,n.,,"fuel, firewood.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:10:59
+ilo-06784-2,ilo-06784,2,TUNGO,v.,/MANGI-: I-/,to use as fuel or firewood.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:11:01
+ilo-06790-2,ilo-06790,2,TUPIG,v.,/AG-/,to make this.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:11:09
+ilo-06790-3,ilo-06790,3,TUPIG,v.,/MANG-:-EN/,to make into this.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:11:13
+ilo-06812-1,ilo-06812,1,TUYU,n.,,rice bran.,,yes,Food Ingredients,0,,2026-12-13T18:11:16
+ilo-06814-1,ilo-06814,1,UBAS,n.,,grape.,,yes,Food Ingredients,0,,2026-12-13T18:11:17
+ilo-06821-1,ilo-06821,1,UBI,n.,,yam with purple meat.,,yes,Food Ingredients,0,,2026-12-13T18:11:19
+ilo-06828-1,ilo-06828,1,UDANG,n.,,"lobster, crayfish.",,yes,Food Ingredients,0,,2026-12-13T18:11:21
+ilo-06836-1,ilo-06836,1,UGAS,n.,,a shrub whose leaves are used for scouring purpose,,yes,Food Preparation and Cooking,0,,2026-12-13T18:11:25
+ilo-06837-1,ilo-06837,1,UGAS,v.,"/AG-, MANG-:-AN/","to wash (dishes, plates, etc.)",,yes,Food Preparation and Cooking,0,,2026-12-13T18:11:44
+ilo-06841-1,ilo-06841,1,UGING,n.,,"charcoal, soot.",,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:11:48
+ilo-06841-2,ilo-06841,2,UGING,v.,/AG-/,to make charcoal.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:11:49
+ilo-06841-3,ilo-06841,3,UGING,v.,/MANG-:-EN/,to make into charcoal.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:11:50
+ilo-06841-4,ilo-06841,4,UGING,v.,/-UM-:-AN/,to smear with charcoal or soot.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:11:50
+ilo-06881-1,ilo-06881,1,ULIKBA,n.,,a fowl with black meat.,,no,,0,,2026-12-13T18:13:22
+ilo-06888-2,ilo-06888,2,ULLUM,v.,/MANG-:-EN/,to wrap well in order to improve the quality of or,,yes,Food Preparation and Cooking,0,,2026-12-13T18:13:27
+ilo-06899-1,ilo-06899,1,UMA,n.,,"tract of land cleared for cultivation, kaingin.",,no,,0,,2026-12-13T18:13:44
+ilo-06899-2,ilo-06899,2,UMA,v.,/AG-/,to clear a tract of land for cultivation.,,no,,0,,2026-12-13T18:13:50
+ilo-06899-3,ilo-06899,3,UMA,v.,/MANG-:-EN/,to clear for cultivation.,,no,,0,,2026-12-13T18:13:51
+ilo-06921-1,ilo-06921,1,UNAS,n.,,sugar cane.,,yes,Food Ingredients,0,,2026-12-13T18:13:53
+ilo-06957-1,ilo-06957,1,UPER,v.,/AG-/,to stay immersed in water for some time.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:14:04
+ilo-06957-2,ilo-06957,2,UPER,v.,/MANGI-: I-/,"to soak, immerse in water.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:14:04
+ilo-06957-3,ilo-06957,3,UPER,v.,/MANG-:-AN/,to make soggy by soaking in water.,,yes,Food Preparation and Cooking,0,,2026-12-13T18:14:05
+ilo-06972-1,ilo-06972,1,URING,,,var. of UGING.,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:14:07
+ilo-07096-1,ilo-07096,1,YAKAYAK,n.,,a shallow basket with meshes through which rice br,,yes,Kitchen Tools and Equipment,0,,2026-12-13T18:14:12
+ilo-07096-2,ilo-07096,2,YAKAYAK,v.,/MANG-:-EN/,"to seive, sift.",,yes,Food Preparation and Cooking,0,,2026-12-13T18:14:14
+ilo-07110-1,ilo-07110,1,YELO,n.,,ice.,,yes,Prepared Foods and Drinks,0,,2026-12-13T18:14:30

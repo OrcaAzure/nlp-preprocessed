@@ -30,6 +30,7 @@ kbd{font:12px ui-monospace,Consolas,monospace;background:var(--chip);border:1px 
 .bar{height:8px;background:var(--chip);border-radius:4px;margin:10px 0 6px;overflow:hidden}
 #barfill{height:100%;width:0;background:var(--accent);transition:width .2s}
 #stats{font-size:13px;color:var(--muted)}
+#pace{font-size:13px;color:var(--accent);font-weight:600;margin-top:4px}
 #cats{font-size:12px;color:var(--muted);margin-top:6px}
 .controls{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
 .controls select,.controls input{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0}
@@ -110,6 +111,7 @@ h1{font-size:40px;line-height:1.15;margin:4px 0 14px;overflow-wrap:anywhere}
       <div id="range"></div>
       <div class="bar"><div id="barfill"></div></div>
       <div id="stats"></div>
+      <div id="pace"></div>
       <div id="cats"></div>
     </div>
     <div class="controls">
@@ -233,6 +235,7 @@ function updateStats() {
   $("#barfill").style.width = (total ? 100 * done / total : 0) + "%";
   $("#stats").textContent = done + " of " + total + " labeled (" + (total ? Math.round(100 * done / total) : 0) + "%) - " + yes + " yes, " + no + " no, " + uns + " unsure";
   $("#cats").textContent = S.cats.map((c, k) => (k + 1) + ": " + per[k]).join("   ");
+  updatePace(total - done);
 }
 
 // ---------- main card ----------
@@ -300,6 +303,33 @@ function renderCard() {
     h("kbd", {}, "B"), " back  ", h("kbd", {}, "C"), " codebook"));
 }
 
+// ---------- pace (display only, never saved) ----------
+const stamps = [];                        // times of your recent first-time answers
+const PACE_WINDOW = 30, MAX_GAP = 120000; // last 30 answers; gaps over 2 min count as a break
+function recordAnswer() { stamps.push(Date.now()); if (stamps.length > PACE_WINDOW + 1) stamps.shift(); }
+function fmtDuration(min) {
+  const t = Math.round(min);
+  if (t < 1) return "less than a minute";
+  if (t < 60) return t + " min";
+  const hrs = Math.floor(t / 60), m = t % 60;
+  if (hrs >= 24) return Math.floor(hrs / 24) + " d " + (hrs % 24) + " h";
+  return hrs + " h " + m + " min";
+}
+function updatePace(left) {
+  const el = $("#pace"); if (!el) return;
+  if (!S.entries.length) { el.textContent = ""; return; }
+  if (left === 0) { el.textContent = "All rows labeled - nice work!"; return; }
+  let sum = 0, n = 0;
+  for (let i = 1; i < stamps.length; i++) {
+    const d = stamps[i] - stamps[i - 1];
+    if (d <= MAX_GAP) { sum += d; n++; }
+  }
+  if (n < 3) { el.textContent = "Pace: calculating... (answer a few more rows)"; return; }
+  const secPer = sum / n / 1000;
+  el.textContent = "Pace: " + (60 / secPer).toFixed(1) + " rows/min (" + Math.round(secPer) +
+    " s per row) - about " + fmtDuration(left * secPer / 60) + " left";
+}
+
 // ---------- actions ----------
 function go(i, push) {
   if (i < 0 || i >= S.entries.length) return;
@@ -330,6 +360,7 @@ async function saveLabel(part, advanceAfter) {
   const i = S.idx, e = S.entries[i];
   try {
     const r = await api("/api/label", { row_id: e.id, is_culinary: part.is_culinary, category: part.category, unsure: S.unsure ? 1 : 0, note: S.note, annotator: S.annotator });
+    if (!S.labels[e.id]) recordAnswer();   // count only newly labeled rows, not edits
     S.labels[e.id] = r.label;
     updateListItem(i); updateStats(); applyFilter();
     if (advanceAfter) advance(); else renderCard();
