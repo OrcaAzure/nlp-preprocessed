@@ -12,8 +12,8 @@
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "notes": "Derived from the source dictionary; shared under the same license (ShareAlike), for non-commercial use, with attribution to the original author.",
   "final": true,
-  "entry_count": 703,
-  "sense_count": 902
+  "entry_count": 665,
+  "sense_count": 834
  },
  "entries": [
   {
@@ -993,45 +993,6 @@
    ]
   },
   {
-   "entry_id": "ilo-00445",
-   "headword": "ANI",
-   "senses": [
-    {
-     "row_id": "ilo-00445-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to harvest crops, reap crops.",
-     "examples": "Mapan kami agani. We’re going to harvest the crops.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-00445-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "Saan mo pay nga anien dagita ta saan da pay nga natangkenan.",
-     "examples": "Don’t harvest those yet for they are not yet mature.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-00456",
    "headword": "ANIS",
    "senses": [
@@ -1066,45 +1027,6 @@
      ],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-00483",
-   "headword": "ANUP",
-   "senses": [
-    {
-     "row_id": "ilo-00483-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to hunt wild animals usually with dogs and guns or bows and arrows and spears.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-00483-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to hunt usually with dogs and guns, or bows and arrows and spears.",
-     "examples": "Inkami manganup ti alingo. We’ll go and hunt a wild pig.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -1367,35 +1289,6 @@
      ],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-00538",
-   "headword": "APIT",
-   "senses": [
-    {
-     "row_id": "ilo-00538-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to harvest, reap.",
-     "examples": "",
-     "synonyms": [
-      "ANI",
-      "see also BURAS"
-     ],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -2132,24 +2025,6 @@
    ]
   },
   {
-   "entry_id": "ilo-00798",
-   "headword": "BAAR",
-   "senses": [
-    {
-     "row_id": "ilo-00798-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "ten bundles (ABTEK) of rice, tenth part of an UYON.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-00799",
    "headword": "BAAW",
    "senses": [
@@ -2278,22 +2153,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Characteristics"
-    },
-    {
-     "row_id": "ilo-00830-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to have substance or content; to develop seeds or kernels, or tuberous roots.",
-     "examples": "Agbagas daytoy maisen. This corn is now developing seeds.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -2350,24 +2209,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-00860",
-   "headword": "BAILITA",
-   "senses": [
-    {
-     "row_id": "ilo-00860-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "the part of the rice plant with the grains that are cut and laid out on the rice field on top of the stubble to dry.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -2700,57 +2541,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01015",
-   "headword": "BANNIIT",
-   "senses": [
-    {
-     "row_id": "ilo-01015-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "fishing tackle.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01015-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to catch fish with a fishing tackle.",
-     "examples": "Mapanak agbanniit. I’ll go fishing with a fishing tackle.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01015-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-AN"
-      ]
-     ],
-     "definition": "to catch with a fishing tackle.",
-     "examples": "Isu ti nangbanniit kadagitoy. He was the one who caught these with a fishing tackle.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01033",
    "headword": "BANGA",
    "senses": [
@@ -2841,57 +2631,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Characteristics"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01056",
-   "headword": "BANGKAG",
-   "senses": [
-    {
-     "row_id": "ilo-01056-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "1. vacant, uncultivated land. 2. a piece of land planted with vegetables; vegetable garden.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01056-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to have a vegetable garden.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01056-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to make into a vegetable garden, to plant with vegetables.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -3134,28 +2873,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01138",
-   "headword": "BARUSBUS",
-   "senses": [
-    {
-     "row_id": "ilo-01138-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "1. to produce new shoots or buds, to sprout again, to revive. 2. to grow luxuriantly.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01149",
    "headword": "BASI",
    "senses": [
@@ -3190,57 +2907,6 @@
       "SARMING"
      ],
      "category": "Kitchen Tools and Equipment"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01177",
-   "headword": "BATENG",
-   "senses": [
-    {
-     "row_id": "ilo-01177-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a large, coarse, rectangular net used in hunting.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01177-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to hunt wild animals with a net.",
-     "examples": "Napan da nagbateng. They went to hunt wild animals with a net.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01177-4",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MAKA-",
-       "MA--AN"
-      ]
-     ],
-     "definition": "to hunt or catch with a net.",
-     "examples": "Adu ti nabatingan da. They were able to hunt many with a net.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -3385,26 +3051,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01224",
-   "headword": "BAYAG",
-   "senses": [
-    {
-     "row_id": "ilo-01224-4",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "1. the generic name for late rice. 2. any plant that gives a second harvest.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [
-      "BIIT"
-     ],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01231",
    "headword": "BAYENGBENG",
    "senses": [
@@ -3501,24 +3147,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-01241-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to pick guavas.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [
-      "BAYABAS"
-     ],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -3825,24 +3453,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01344",
-   "headword": "BIN-I",
-   "senses": [
-    {
-     "row_id": "ilo-01344-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "seedling, seeds kept for the next planting season.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -4180,24 +3790,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01458",
-   "headword": "BUBO",
-   "senses": [
-    {
-     "row_id": "ilo-01458-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a kind of large or small bow net made of bamboo which is used to catch fresh water shrimps or fish.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01461",
    "headword": "BUBUD",
    "senses": [
@@ -4500,43 +4092,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-01568-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to bear fruits.",
-     "examples": "Agbunga ti mangga min. Our mango tree is now bearing fruits.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-01568-4",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ],
-      [
-       "MANGI-",
-       "I-"
-      ]
-     ],
-     "definition": "to bear, result to, lead to.",
-     "examples": "Adu ti bungaen dayta mangga yo. That mango tree of yours will bear many fruits.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -4621,60 +4176,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01585",
-   "headword": "BURAK",
-   "senses": [
-    {
-     "row_id": "ilo-01585-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to shake in order to collect the fish, shrimps, crabs, etc. caught in (the fagot).",
-     "examples": "Binurak ko tay rama. I shook the fagots and collected the fish, shrimps, crabs, etc. caught in them.",
-     "synonyms": [
-      "SANGAT"
-     ],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01589",
-   "headword": "BURAS",
-   "senses": [
-    {
-     "row_id": "ilo-01589-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to pick or gather (fruits), especially when ripe or mature.",
-     "examples": "Burasem dagiti mangga tayon. Pick our mango fruits.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -4954,24 +4455,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01662",
-   "headword": "DADAPILAN",
-   "senses": [
-    {
-     "row_id": "ilo-01662-1",
-     "pos": "",
-     "affixes": [],
-     "definition": "see under DAPIL.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01701",
    "headword": "DAING",
    "senses": [
@@ -4988,24 +4471,6 @@
      "variants": [],
      "see_also": [],
      "category": "Prepared Foods and Drinks"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01707",
-   "headword": "DAKLIS",
-   "senses": [
-    {
-     "row_id": "ilo-01707-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a kind of seine used for fishing in the sea near the shore.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -5480,24 +4945,6 @@
    ]
   },
   {
-   "entry_id": "ilo-01832",
-   "headword": "DARONDON",
-   "senses": [
-    {
-     "row_id": "ilo-01832-1",
-     "pos": "adj.",
-     "affixes": [],
-     "definition": "producing a second crop: said of fruit bearing trees.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-01833",
    "headword": "DAROY",
    "senses": [
@@ -5558,28 +5005,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01863",
-   "headword": "DAWI",
-   "senses": [
-    {
-     "row_id": "ilo-01863-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "-UM-"
-      ]
-     ],
-     "definition": "to bite a baited hook: said in fishing.",
-     "examples": "Nabayagak ditoyen ngem awan pay ti dimmawi. I have been here for a long time but not one has taken a bite at my bait.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -5863,24 +5288,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-01993",
-   "headword": "DINGOEN",
-   "senses": [
-    {
-     "row_id": "ilo-01993-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "animals, especially hogs, raised for meat.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -6299,45 +5706,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-02269",
-   "headword": "GAPAS",
-   "senses": [
-    {
-     "row_id": "ilo-02269-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to harvest rice by cutting the upper part of the stalks where the grains are attached with a sickle.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-02269-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "1. to cut the top part of (rice or any other plant) with a sickle. 2. to cut or attack with a sickle.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -6964,24 +6332,6 @@
    ]
   },
   {
-   "entry_id": "ilo-02539",
-   "headword": "IKET",
-   "senses": [
-    {
-     "row_id": "ilo-02539-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "any net used for catching fish, shrimps, etc.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-02572",
    "headword": "IMAS",
    "senses": [
@@ -7330,62 +6680,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-02721-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "separate rice grains from the harvested stalks especially with the feet.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-02721-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to separate the grains of (harvested rice), to thresh rice grains.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-02722",
-   "headword": "IRIK-IRIK",
-   "senses": [
-    {
-     "row_id": "ilo-02722-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to step on or trample someone moving the feet as when separating rice grains from the stalks.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -7484,39 +6778,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-02776-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to lay an egg.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-02776-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANGI-",
-       "I-"
-      ]
-     ],
-     "definition": "to lay (an egg or eggs).",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -7935,45 +7196,6 @@
    ]
   },
   {
-   "entry_id": "ilo-02935",
-   "headword": "KALAP",
-   "senses": [
-    {
-     "row_id": "ilo-02935-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to catch fish.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-02935-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to catch (fish).",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-02945",
    "headword": "KALAWKAW",
    "senses": [
@@ -8047,29 +7269,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-02975",
-   "headword": "KALLAWIT",
-   "senses": [
-    {
-     "row_id": "ilo-02975-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to catch with a hook.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -8300,45 +7499,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-03049",
-   "headword": "KAMMEL",
-   "senses": [
-    {
-     "row_id": "ilo-03049-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to catch fish with the hands.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-03049-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MAKA-",
-       "MA-"
-      ]
-     ],
-     "definition": "to catch or be able to catch with the hands in the water as a fish or as one like a fish.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -8714,28 +7874,6 @@
    ]
   },
   {
-   "entry_id": "ilo-03168",
-   "headword": "KARAS",
-   "senses": [
-    {
-     "row_id": "ilo-03168-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to catch fish by bailing or scooping water from the place where the fish are.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-03182",
    "headword": "KAREMKEM",
    "senses": [
@@ -8894,57 +8032,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-03233",
-   "headword": "KASAG",
-   "senses": [
-    {
-     "row_id": "ilo-03233-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a kind of dome-shaped trap for fish set down on the bottom of rivers, brooks, lakes, etc.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-03233-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to catch fish with this.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-03233-4",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MAKA-",
-       "MA-"
-      ]
-     ],
-     "definition": "to catch or be able to catch fish with this.",
-     "examples": "Adu ti nakasag na. He was able to catch many fish with the KASAG.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -10599,50 +9686,6 @@
    ]
   },
   {
-   "entry_id": "ilo-03993",
-   "headword": "LAWIN",
-   "senses": [
-    {
-     "row_id": "ilo-03993-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-AN"
-      ]
-     ],
-     "definition": "to catch (fish) with hook and line.",
-     "examples": "Mapan kami aglawin ti sida. We will go catch fish with hook and line for our meal.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-03993-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MA--AN"
-      ]
-     ],
-     "definition": "to be caught with hook and line.",
-     "examples": "Adu ti nalawinan. We caught many (fish) with hook and line.",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [
-      "BANNIIT"
-     ],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-03998",
    "headword": "LAYA",
    "senses": [
@@ -11652,24 +10695,6 @@
    ]
   },
   {
-   "entry_id": "ilo-04354",
-   "headword": "MANDALA",
-   "senses": [
-    {
-     "row_id": "ilo-04354-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a big heap of bundles of harvested rice.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-04358",
    "headword": "MANI",
    "senses": [
@@ -12367,23 +11392,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-04621-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to gather or harvest (vegetables).",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -12665,24 +11673,6 @@
      ],
      "see_also": [],
      "category": "Kitchen Tools and Equipment"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-04805",
-   "headword": "PAGAY",
-   "senses": [
-    {
-     "row_id": "ilo-04805-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "1. rice plant. 2. unhusked rice grain.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -14192,48 +13182,6 @@
    ]
   },
   {
-   "entry_id": "ilo-05551",
-   "headword": "PUROS",
-   "senses": [
-    {
-     "row_id": "ilo-05551-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to pick (a fruit).",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-05551-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MA-"
-      ]
-     ],
-     "definition": "to be picked: said of fruits.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-05569",
    "headword": "PUSIT",
    "senses": [
@@ -15049,44 +13997,6 @@
    ]
   },
   {
-   "entry_id": "ilo-06021",
-   "headword": "SARUKANG",
-   "senses": [
-    {
-     "row_id": "ilo-06021-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a pole with a basket-like contraption at its end used to pick mangoes.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-06021-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to pick (mangoes) using this.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-06041",
    "headword": "SAWSAW",
    "senses": [
@@ -15592,24 +14502,6 @@
    ]
   },
   {
-   "entry_id": "ilo-06254",
-   "headword": "SIPUK",
-   "senses": [
-    {
-     "row_id": "ilo-06254-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "small heap of harvested rice.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-06278",
    "headword": "SITSARUN",
    "senses": [
@@ -16059,60 +14951,6 @@
    ]
   },
   {
-   "entry_id": "ilo-06431",
-   "headword": "TABUKUL",
-   "senses": [
-    {
-     "row_id": "ilo-06431-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a casting net; a round casting net used in rivers and at sea, and occasionally to catch birds.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-06431-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-AN"
-      ]
-     ],
-     "definition": "to cast a net.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-06431-3",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MA--AN"
-      ]
-     ],
-     "definition": "to be caught by a net, said of fish.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-06434",
    "headword": "TABUNGAW",
    "senses": [
@@ -16287,44 +15125,6 @@
    ]
   },
   {
-   "entry_id": "ilo-06504",
-   "headword": "TALLAKEB",
-   "senses": [
-    {
-     "row_id": "ilo-06504-1",
-     "pos": "n.",
-     "affixes": [],
-     "definition": "a basket-like contraption used in catching fish in shallow waters.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-06504-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-AN"
-      ]
-     ],
-     "definition": "to catch (fish) using this.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-06510",
    "headword": "TALTAG",
    "senses": [
@@ -16347,32 +15147,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Preparation and Cooking"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-06515",
-   "headword": "TALUN",
-   "senses": [
-    {
-     "row_id": "ilo-06515-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ],
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to farm, cultivate; to plant with rice.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
@@ -16718,67 +15492,6 @@
    ]
   },
   {
-   "entry_id": "ilo-06729",
-   "headword": "TUBA",
-   "senses": [
-    {
-     "row_id": "ilo-06729-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to get juice from a palm tree.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
-   "entry_id": "ilo-06730",
-   "headword": "TUBBU",
-   "senses": [
-    {
-     "row_id": "ilo-06730-1",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to harvest sugar cane by cutting it down.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    },
-    {
-     "row_id": "ilo-06730-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "MANG-",
-       "-EN"
-      ]
-     ],
-     "definition": "to harvest (sugar cane) by cutting it down.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
-    }
-   ]
-  },
-  {
    "entry_id": "ilo-06731",
    "headword": "TUBBUG",
    "senses": [
@@ -16793,22 +15506,6 @@
      "variants": [],
      "see_also": [],
      "category": "Food Ingredients"
-    },
-    {
-     "row_id": "ilo-06731-2",
-     "pos": "v.",
-     "affixes": [
-      [
-       "AG-"
-      ]
-     ],
-     "definition": "to secrete juice, sap, milk, etc.",
-     "examples": "",
-     "synonyms": [],
-     "antonyms": [],
-     "variants": [],
-     "see_also": [],
-     "category": "Food Production and Harvesting"
     }
    ]
   },
