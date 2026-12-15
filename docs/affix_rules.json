@@ -1,0 +1,8 @@
+{
+  "_note": "Heuristic rules, NOT verified by a native speaker. Affixes recorded in culinary.json are added automatically at runtime; this file holds extras. Edit freely, no code change needed.",
+  "extra_prefixes": ["nag", "mag", "nang", "pang", "naka", "maka", "nangi", "pangi", "nai", "mai", "pag"],
+  "extra_suffixes": ["en", "an"],
+  "infixes": ["um", "in"],
+  "enclitics": ["ko", "mo", "na", "da", "ta", "tayo", "yo", "mi", "m"],
+  "nasal": { "mam": ["p", "b"], "man": ["t", "s", "d"], "mang": ["k", ""], "pam": ["p", "b"], "pan": ["t", "s", "d"], "pang": ["k", ""] }
+}

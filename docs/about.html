@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Diksyonaryo ti Taraon</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><nav aria-label="Main"><a href="index.html">Dictionary</a><a href="about.html" aria-current="page">About</a></nav>
+<h1>About</h1><p>Diksyonaryo ti Taraon: An Ilocano–English Culinary Dictionary</p></div><div class="weave" aria-hidden="true"></div></header>
+<main class="wrap prose">
+<p>Diksyonaryo ti Taraon is an Ilokano–English culinary dictionary: a searchable, categorized collection of Ilokano food vocabulary. It currently holds <b id="ne">…</b> entries and <b id="ns">…</b> senses across <b id="nc">…</b> categories. It covers more than dish and ingredient names: cooking methods, kitchen tools, food characteristics, eating and drinking terms, and food production are included too.</p>
+<h2>Why we made it</h2>
+<p>Local languages carry a community’s customs, knowledge and way of seeing the world, and language documentation is more than recording words: it also means organizing vocabulary and making it easy to reach. Ilokano is a major Philippine language, and 41.3% of households in the Cordillera Administrative Region reported speaking it at home in the 2020 census (PSA, 2024). Food words are at particular risk of being forgotten, since many traditional Ilokano foods are unfamiliar to younger generations (Talbo, 2022). Ilokano dictionaries exist mostly in print, where finding food words means scanning the whole book. In our searches for this study we did not find a comparable domain-specific, searchable Ilokano resource, so we built one from an existing dictionary rather than starting from scratch.</p>
+<h2>Where the words come from</h2>
+<p>All entries are drawn from Ernesto Constantino’s <i>Ilokano Dictionary</i> (University of Hawaii Press, 1971), part of the PALI Language Texts series, with roughly 7,000 Ilokano entries. We used its open-access edition (NEH / Mellon Foundation), released under CC BY-NC-SA 4.0. Headwords, affix information, English definitions, example sentences and related words are taken from that source.</p>
+<h2>How it was made</h2>
+<ol><li><b>Extraction.</b> The dictionary text was extracted from the PDF with a rule-based parser into structured entries (headword, part of speech, affixes, definition, examples, related words).</li>
+<li><b>Annotation.</b> Two annotators independently identified culinary entries and assigned each a category. A third annotator resolved their disagreements.</li>
+<li><b>Categories.</b> Each sense belongs to one of the categories below.</li>
+<li><b>Publication.</b> The validated entries are published as one JSON file that powers this website.</li></ol>
+<dl id="cats"></dl>
+<h2>How search works</h2>
+<ul>
+<li><b>Ilokano word search (affix-aware).</b> Ilokano builds words with prefixes, suffixes, infixes and reduplication, so the form you hear or read, such as <i>ingayagay</i>, can differ from the headword it is listed under, <i>gayagay</i>. This search tries to peel affixes, infixes, repeated syllables, nasal changes and pronoun endings off the word you type, up to two steps, and only accepts a base form that exists as a headword in this dictionary. It uses the affixes recorded in the dictionary plus a short list of common variants that is still being checked with native speakers. It is rule-based, it can miss forms, and it can occasionally match the wrong word. Each derived match shows how it was made. Exact headwords come first, then derived matches, then words that start with what you typed.</li>
+<li><b>English meaning search (semantic).</b> Your English phrase is converted to a vector by a general-purpose sentence model (all-MiniLM-L6-v2, a Sentence-BERT model) that runs in your browser, and compared by cosine similarity with vectors of the English definitions. Related words can be found even without shared keywords, for example “to boil” can surface cooking terms. Results below a similarity threshold are hidden, and each entry is ranked by its best-matching definition. The model was not trained on Ilokano or on food vocabulary, so some results will be loose. The model is downloaded the first time you use this mode.</li>
+<li><b>Category and affix filters</b> narrow either search.</li></ul>
+<h2>Limitations</h2>
+<ul><li>The source dates from 1971. Some spellings are outdated and modern dishes (for example <i>dinakdakan</i>) are not included.</li>
+<li>Definitions and examples are the source’s, and the data was machine-extracted from a PDF, so a few errors may remain. Corrections are welcome.</li>
+<li>Search evaluation is still in progress. Results will be reported in our paper.</li></ul>
+<h2>Credits and license</h2>
+<p>Source: Constantino, E. (1971). <i>Ilokano dictionary</i>. University of Hawaii Press. This site’s data is derived from it and shared under the same license, <a id="lic" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, for non-commercial use with attribution to the original author. Changes were made (selection, categorization, restructuring).</p>
+<p>Authors: Quelvin Ross Dahilan, Nathaniel de la Rosa, Leo Delos Reyes, Kenneth Miguel Gumayagay, Archilles Zinichi Kyle Sambot, Adrian Jay Soralde. Saint Louis University. Advisor: TBD.</p>
+<p>To report a correction, open an issue on this project’s GitHub repository.</p>
+<h2>References</h2>
+<ul><li>Constantino, E. (1971). <a href="https://scholarspace.manoa.hawaii.edu/items/5408255e-2108-48dc-841b-28edc779f078/full">Ilokano dictionary</a>. University of Hawaii Press.</li>
+<li>Fortes-Galvan, F. C., &amp; Roxas, R. E. (2006). <a href="https://aclanthology.org/Y06-1036/">A constraint-based morphological analyzer for concatenative and non-concatenative morphology</a>. PACLIC 20.</li>
+<li>Maxwell, M., &amp; Poser, W. (2004). <a href="https://preview.aclanthology.org/fix_video/W04-2113.pdf">Morphological interfaces to dictionaries</a>. COLING 2004 Workshop.</li>
+<li>Reimers, N., &amp; Gurevych, I. (2019). <a href="https://aclanthology.org/D19-1410/">Sentence-BERT</a>. EMNLP-IJCNLP 2019.</li>
+<li>Talbo, W. R. (2022). <a href="https://doi.org/10.69566/ijestm.v31i1.291">Traditional foods of Ilokanos</a>. The Vector, 31(1).</li></ul>
+</main>
+<footer class="wrap">Data: Constantino (1971), CC BY-NC-SA 4.0.</footer>
+<script type="module">
+const [d, c] = await Promise.all(["culinary.json", "categories.json"].map(f => fetch(f).then(r => r.json())));
+ne.textContent = d.metadata.entry_count; ns.textContent = d.metadata.sense_count; nc.textContent = c.length; lic.href = d.metadata.license_url;
+cats.innerHTML = c.map(x => `<dt>${x.name}</dt><dd>${x.definition}</dd>`).join("");
+</script></body></html>
