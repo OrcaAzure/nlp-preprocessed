@@ -53,7 +53,7 @@ function derive(q, ix) {
   return found;
 }
 
-// tier 1 exact headword, tier 2 affix-derived (with explanation), tier 3 starts-with
+// tier 1 exact headword, 2 affix-derived (with explanation), 3 starts-with, 4 similar spelling
 export function search(ix, query) {
   const q = key(query);
   if (!q || q.length > 40) return [];
@@ -64,5 +64,16 @@ export function search(ix, query) {
     .forEach(([base, ops]) => ix.map.get(base).forEach(e => add(e, 2, { base, ops })));
   let n = 0;
   for (const k of ix.sorted) if (k.startsWith(q) && n++ < 30) ix.map.get(k).forEach(e => add(e, 3, {}));
+  // tier 4: only when nothing else matched; headwords within one edit (substitution, insertion, deletion, swap)
+  if (!out.length && q.length >= 5) { n = 0; for (const k of ix.sorted) if (n < 8 && within1(q, k)) { n++; ix.map.get(k).forEach(e => add(e, 4, {})); } }
   return out;
+}
+
+export function within1(a, b) {
+  if (a === b) return true;
+  const la = a.length, lb = b.length;
+  if (Math.abs(la - lb) > 1) return false;
+  let i = 0; while (i < la && i < lb && a[i] === b[i]) i++;
+  if (la === lb) return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  return la > lb ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i);
 }

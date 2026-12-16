@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Diksyonaryo ti Taraon — Ilokano–English Culinary Dictionary</title>
-<meta name="description" content="Searchable Ilokano–English culinary dictionary with affix-aware and meaning-based search.">
+<meta name="description" content="Searchable Ilokano–English culinary dictionary with affix-aware search.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231b2a5e'/%3E%3Crect y='70' width='100' height='12' fill='%23b4322f'/%3E%3Ctext x='50' y='60' font-size='58' text-anchor='middle' fill='white' font-family='serif'%3ET%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap">
-<nav aria-label="Main"><a href="index.html" aria-current="page">Dictionary</a><a href="about.html">About</a></nav>
-<h1>Diksyonaryo ti Taraon</h1><p>An Ilokano–English culinary dictionary: food, cooking, and eating words with English meanings and examples.</p>
-<div class="seg" role="group" aria-label="Search mode"><button id="m-word" aria-pressed="true">Ilokano word</button><button id="m-mean" aria-pressed="false">English meaning</button></div>
-<button class="rand" id="rand">Random word</button>
-<label for="q" hidden>Search</label><input id="q" class="search" type="search" autocomplete="off">
-<p class="hint" id="hint" aria-live="polite"></p></div><div class="weave" aria-hidden="true"></div></header>
+<script src="theme.js"></script><link rel="stylesheet" href="style.css"></head><body>
+<header class="hero"><div class="wrap">
+<nav class="top" aria-label="Main"><a href="index.html" aria-current="page">Dictionary</a><a href="about.html">About</a><button class="icon" id="theme" aria-label="Toggle dark mode">◐</button></nav>
+<h1>Diksyonaryo ti Taraon</h1>
+<p class="sub">An Ilokano–English culinary dictionary: words for food, cooking, and eating, with English meanings and examples.</p>
+<dl class="stats" id="stats"></dl></div><div class="weave" aria-hidden="true"></div></header>
+<div class="wrap"><section class="card" aria-label="Search">
+<div class="tabs" role="group" aria-label="Search by"><button id="m-word" aria-pressed="true">Ilokano word</button><button id="m-def" aria-pressed="false">English definition</button><button class="rand" id="rand">Random word</button></div>
+<div class="field"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<label for="q" hidden>Search</label><input id="q" type="search" autocomplete="off" spellcheck="false"></div>
+<div class="under"><p id="hint"></p><div class="tries" id="tries"></div></div></section></div>
 <div class="bar"><div class="wrap"><div id="cats" role="group" aria-label="Filter by category" style="display:contents"></div>
-<select id="aff" aria-label="Filter by affix"><option value="">Any affix</option></select><nav class="jump" id="jump" aria-label="Jump to letter"></nav></div></div>
-<div class="wrap status" id="status" aria-live="polite"></div><main class="wrap" id="list"></main>
-<button class="top" id="top" aria-label="Back to top">↑</button>
-<footer class="wrap" id="foot">Data: Constantino, <i>Ilokano Dictionary</i> (1971), CC BY-NC-SA 4.0. <a href="about.html">About &amp; credits</a></footer>
+<select id="aff" aria-label="Filter by affix"><option value="">Any affix</option></select></div></div>
+<div class="wrap"><nav class="jump" id="jump" aria-label="Jump to letter"></nav><div class="status" id="status" aria-live="polite"></div></div>
+<main class="wrap" id="list"></main>
+<button class="topbtn" id="top" aria-label="Back to top">↑</button>
+<footer class="wrap" id="foot"></footer>
 <script type="module" src="app.js"></script></body></html>
