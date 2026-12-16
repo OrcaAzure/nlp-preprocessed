@@ -1,6 +1,6 @@
 // Rule-based affix stripping with lexicon verification: a derived base is accepted
 // only if it is an existing headword. No DOM access, importable from Node.
-import { CFG } from "./config.js";
+import { CFG } from "./config.js?v=3";
 export const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 export const key = s => norm(s).replace(/[\s\-']+/g, "");
 

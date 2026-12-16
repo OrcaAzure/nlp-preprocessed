@@ -1,5 +1,5 @@
-import { buildIndex, search, key } from "./affix-search.js";
-import { CFG } from "./config.js";
+import { buildIndex, search, key } from "./affix-search.js?v=3";
+import { CFG } from "./config.js?v=3";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
